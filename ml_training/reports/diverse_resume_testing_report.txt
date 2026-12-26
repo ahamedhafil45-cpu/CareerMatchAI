@@ -1,0 +1,150 @@
+=== STAGE 5: END-TO-END TESTING WITH 8 DIVERSE RESUME EXAMPLES ===
+
+------------------------------------------------------------------------
+TEST CASE: TC_01_DATA_SCIENTIST — Senior Data Scientist & Machine Learning Engineer
+------------------------------------------------------------------------
+  Predicted Career Role : Data Scientist (Top-3: [{'role': 'Data Scientist', 'confidence_pct': 40.76}, {'role': 'Machine Learning Engineer', 'confidence_pct': 18.19}, {'role': 'Data Engineer', 'confidence_pct': 15.94}])
+  Predicted Macro Domain: INFORMATION-TECHNOLOGY
+  Extracted Skills (40): python, machine learning, sql, deep learning, natural language processing, data science, power bi, tableau, tensorflow, scikit-learn, pytorch, aws, numpy, git, pandas, statistics, docker, spark
+  Top 3 Job Recommendations:
+    1. Machine Learning Engineer [INFORMATION-TECHNOLOGY] — Match Score: 99.0% (Matched Skills: data scientist, deep learning, machine learning models, natural, natural language processing, numpy; Missing: machine learning engineer, feature engineering, production, matplotlib)
+    2. Data Scientist [INFORMATION-TECHNOLOGY] — Match Score: 89.5% (Matched Skills: data scientist, deep learning, power bi, python, r, scikit-learn; Missing: data visualization, matplotlib, seaborn, data analyst)
+    3. AI Researcher [INFORMATION-TECHNOLOGY] — Match Score: 74.4% (Matched Skills: classification, deep learning, natural, natural language processing, python, pytorch; Missing: vision, computer vision, image, reinforcement learning)
+  Skill Gap Analysis (Target: Data Scientist): Readiness=70.0% (Strong Readiness)
+    - Matched Core Skills : python, tableau, r, tensorflow, scikit-learn, sql, statistics, data scientist
+    - Missing Core Skills : data visualization, matplotlib
+  Resume Quality Score  : 79.5% | Suggestions (1):
+    * [High - Target Role Keywords (Data Scientist)] Missing high-frequency core keywords for Data Scientist: data visualization, matplotlib. -> If you have hands-on familiarity with data visualization, matplotlib, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework.
+
+------------------------------------------------------------------------
+TEST CASE: TC_02_FULL_STACK_WEB_DEV — Full Stack Web Developer (React / Node.js / TypeScript)
+------------------------------------------------------------------------
+  Predicted Career Role : Full Stack Developer (Top-3: [{'role': 'Full Stack Developer', 'confidence_pct': 59.21}, {'role': 'Software Engineer', 'confidence_pct': 13.52}, {'role': 'UI/UX Engineer', 'confidence_pct': 3.53}])
+  Predicted Macro Domain: INFORMATION-TECHNOLOGY
+  Extracted Skills (39): javascript, html, mongodb, mysql, react, integration, css, git, redis, api, docker, node.js, postgresql, rest apis, software engineer, agile, full stack, github
+  Top 3 Job Recommendations:
+    1. Full Stack Developer [INFORMATION-TECHNOLOGY] — Match Score: 99.0% (Matched Skills: agile, css, express.js, full stack, git, html; Missing: scrum, database management)
+    2. Software Engineer [INFORMATION-TECHNOLOGY] — Match Score: 78.2% (Matched Skills: agile, docker, git, javascript, kanban, mongodb; Missing: python, java, scrum, c++)
+    3. UI/UX Engineer [INFORMATION-TECHNOLOGY] — Match Score: 67.3% (Matched Skills: agile, css, git, html, javascript, react; Missing: figma, sketch, adobe xd, front-end)
+  Skill Gap Analysis (Target: Full Stack Developer): Readiness=83.3% (Strong Readiness)
+    - Matched Core Skills : javascript, mongodb, web applications, node.js, mysql, full stack, css, react, agile
+    - Missing Core Skills : scrum
+  Resume Quality Score  : 75.5% | Suggestions (3):
+    * [Medium - Section Completeness] Missing or unclear resume sections: Certifications / Achievements. -> Add dedicated Certifications / Achievements section headers so ATS parsers can segment your profile accurately.
+    * [High - Impact Quantification] Only 2 measurable metric(s) detected in your resume. -> Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers.
+    * [High - Target Role Keywords (Full Stack Developer)] Missing high-frequency core keywords for Full Stack Developer: scrum. -> If you have hands-on familiarity with scrum, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework.
+
+------------------------------------------------------------------------
+TEST CASE: TC_03_DEVOPS_CLOUD_ENGINEER — Cloud Infrastructure & DevOps Engineer
+------------------------------------------------------------------------
+  Predicted Career Role : DevOps Engineer (Top-3: [{'role': 'DevOps Engineer', 'confidence_pct': 75.15}, {'role': 'Cloud Architect', 'confidence_pct': 9.48}, {'role': 'System Administrator', 'confidence_pct': 1.9}])
+  Predicted Macro Domain: INFORMATION-TECHNOLOGY
+  Extracted Skills (33): python, linux, networking, azure, aws, devops, git, ansible, terraform, docker, unix, jenkins, production, kubernetes, scanning, github, ci/cd, bash
+  Top 3 Job Recommendations:
+    1. DevOps Engineer [INFORMATION-TECHNOLOGY] — Match Score: 99.0% (Matched Skills: ansible, aws, azure, bash, ci/cd, devops; Missing: containerization)
+    2. Cloud Architect [INFORMATION-TECHNOLOGY] — Match Score: 96.2% (Matched Skills: architect, aws, azure, ci/cd, devops, docker; Missing: cloud infrastructure, cloud security, iam, containerization)
+    3. Cloud Engineer [INFORMATION-TECHNOLOGY] — Match Score: 74.8% (Matched Skills: architect, aws, azure, bash, cloudformation, devops; Missing: migration, cloud migration, lambda, serverless)
+  Skill Gap Analysis (Target: DevOps Engineer): Readiness=83.3% (Strong Readiness)
+    - Matched Core Skills : aws, devops, python, azure, docker, kubernetes, ci/cd, ansible, jenkins, bash
+    - Missing Core Skills : 
+  Resume Quality Score  : 67.1% | Suggestions (2):
+    * [Medium - Section Completeness] Missing or unclear resume sections: Projects. -> Add dedicated Projects section headers so ATS parsers can segment your profile accurately.
+    * [High - Impact Quantification] Only 2 measurable metric(s) detected in your resume. -> Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers.
+
+------------------------------------------------------------------------
+TEST CASE: TC_04_FINANCIAL_ANALYST — Senior Corporate Financial Analyst & Accountant
+------------------------------------------------------------------------
+  Predicted Career Role : Data Analyst (Top-3: [{'role': 'Data Analyst', 'confidence_pct': 18.85}, {'role': 'Business Analyst', 'confidence_pct': 6.13}, {'role': 'Project Manager', 'confidence_pct': 5.72}])
+  Predicted Macro Domain: FINANCE
+  Extracted Skills (40): excel, power bi, tax, accounts payable, financial statements, sap, budget, financial reporting, quickbooks, accounts receivable, general ledger, reconciliation, manufacturing, financial management, audit, financial modeling, ledger, cpa
+  Top 3 Job Recommendations:
+    1. Finance Specialist - 1771249 [FINANCE] — Match Score: 61.5% (Matched Skills: accounts payable, accounts receivable, excel, financial reporting; Missing: data analysis, billing, tabs3)
+    2. Finance Specialist [FINANCE] — Match Score: 58.0% (Matched Skills: accounts payable, accounts receivable, excel, financial modeling, financial reporting; Missing: financial analysis, accounting principles, tax regulations, attention to detail)
+    3. Finance Manager [FINANCE] — Match Score: 57.7% (Matched Skills: accounts payable, accounts receivable, cpa, excel, financial modeling, financial reporting; Missing: accounting, financial analysis, cash management, tax management)
+  Skill Gap Analysis (Target: Business Analyst): Readiness=23.3% (Developing / High Skill Gap)
+    - Matched Core Skills : business administration, power bi, excel
+    - Missing Core Skills : business analyst, tableau, sql, business analysis, process improvements, data visualization, process improvement
+  Resume Quality Score  : 46.9% | Suggestions (2):
+    * [Medium - Section Completeness] Missing or unclear resume sections: Projects, Certifications / Achievements. -> Add dedicated Projects, Certifications / Achievements section headers so ATS parsers can segment your profile accurately.
+    * [High - Target Role Keywords (Business Analyst)] Missing high-frequency core keywords for Business Analyst: business analyst, tableau, sql, business analysis, process improvements, data visualization. -> If you have hands-on familiarity with business analyst, tableau, sql, business analysis, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework.
+
+------------------------------------------------------------------------
+TEST CASE: TC_05_CYBERSECURITY_ANALYST — Cybersecurity & SOC Incident Response Analyst
+------------------------------------------------------------------------
+  Predicted Career Role : Cybersecurity Analyst (Top-3: [{'role': 'Cybersecurity Analyst', 'confidence_pct': 89.24}, {'role': 'System Administrator', 'confidence_pct': 2.36}, {'role': 'Game Developer', 'confidence_pct': 0.48}])
+  Predicted Macro Domain: INFORMATION-TECHNOLOGY
+  Extracted Skills (34): python, linux, microsoft access, active directory, risk assessment, network security, bash, cybersecurity, information security, nmap, vulnerability assessment, edr, ceh, metasploit, burp suite, wireshark, encryption, firewall
+  Top 3 Job Recommendations:
+    1. Cybersecurity Analyst [INFORMATION-TECHNOLOGY] — Match Score: 99.0% (Matched Skills: comptia security+, cybersecurity, encryption, incident response, network security, penetration testing; Missing: cissp, information systems, firewalls, security policies)
+    2. Threat Hunting Analyst /Information Technology Specialist 3 (Information Security), ref 5774M-10BR [INFORMATION-TECHNOLOGY] — Match Score: 56.9% (Matched Skills: endpoint detection and response, ids/ips, incident response, information assurance, network security; Missing: cyber security, information technology, data analysis, identity and access management)
+    3. Tier 1 JSOC Analyst/Information Technology Specialist 3 (Information Security), ref 5774-Tier 1 [INFORMATION-TECHNOLOGY] — Match Score: 53.4% (Matched Skills: incident response, information assurance, network security, penetration testing; Missing: cyber security, information technology, computer programming, system administration)
+  Skill Gap Analysis (Target: Cybersecurity Analyst): Readiness=66.7% (Moderate Readiness)
+    - Matched Core Skills : cybersecurity, comptia security+, incident response, penetration testing, vulnerability, network security, siem, risk assessment
+    - Missing Core Skills : cissp, information systems
+  Resume Quality Score  : 58.8% | Suggestions (3):
+    * [Medium - Section Completeness] Missing or unclear resume sections: Projects. -> Add dedicated Projects section headers so ATS parsers can segment your profile accurately.
+    * [High - Impact Quantification] Only 2 measurable metric(s) detected in your resume. -> Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers.
+    * [High - Target Role Keywords (Cybersecurity Analyst)] Missing high-frequency core keywords for Cybersecurity Analyst: cissp, information systems. -> If you have hands-on familiarity with cissp, information systems, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework.
+
+------------------------------------------------------------------------
+TEST CASE: TC_06_HR_SPECIALIST — Human Resources & Talent Acquisition Specialist
+------------------------------------------------------------------------
+  Predicted Career Role : Human Resources Specialist (Top-3: [{'role': 'Human Resources Specialist', 'confidence_pct': 79.7}, {'role': 'Product Manager', 'confidence_pct': 1.31}, {'role': 'Project Manager', 'confidence_pct': 1.13}])
+  Predicted Macro Domain: INFORMATION-TECHNOLOGY
+  Extracted Skills (27): microsoft office, human resource management, employee relations, performance management, coordination, talent acquisition, benefits administration, hr, hiring, human resources, talent management, law, employee engagement, engagement, human resource, workshops, workday, resource management
+  Top 3 Job Recommendations:
+    1. Human Resources Specialist [HR] — Match Score: 84.2% (Matched Skills: benefits administration, employee engagement, employee relations, hr, human resource, human resource management; Missing: shrm-cp, hr software, training and development, retention)
+    2. Human Resources Specialist [HR] — Match Score: 47.8% (Matched Skills: employee relations, performance management; Missing: hr principles, recruitment, onboarding, compliance)
+    3. Human Resources Specialist [HR] — Match Score: 42.6% (Matched Skills: benefits administration, employee relations; Missing: recruitment, hr policies and procedures, conflict resolution, advisory skills)
+  Skill Gap Analysis (Target: Human Resources Specialist): Readiness=60.0% (Moderate Readiness)
+    - Matched Core Skills : human resources, hr, employee engagement, human resource management, resource management, human resource, employee relations, workday
+    - Missing Core Skills : shrm-cp, hr software
+  Resume Quality Score  : 48.7% | Suggestions (3):
+    * [Medium - Section Completeness] Missing or unclear resume sections: Projects, Certifications / Achievements. -> Add dedicated Projects, Certifications / Achievements section headers so ATS parsers can segment your profile accurately.
+    * [High - Impact Quantification] Only 1 measurable metric(s) detected in your resume. -> Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers.
+    * [High - Target Role Keywords (Human Resources Specialist)] Missing high-frequency core keywords for Human Resources Specialist: shrm-cp, hr software. -> If you have hands-on familiarity with shrm-cp, hr software, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework.
+
+------------------------------------------------------------------------
+TEST CASE: TC_07_WEAK_FRESHER_RESUME — Entry-Level Graduate with Few Skills, Passive Phrasing & Missing Sections
+------------------------------------------------------------------------
+  Predicted Career Role : Data Analyst (Top-3: [{'role': 'Data Analyst', 'confidence_pct': 8.52}, {'role': 'Software Engineer', 'confidence_pct': 7.59}, {'role': 'UI/UX Engineer', 'confidence_pct': 6.02}])
+  Predicted Macro Domain: INFORMATION-TECHNOLOGY
+  Extracted Skills (9): excel, customer service, microsoft word, data entry, html, filing, css, computer applications, microsoft
+  Top 3 Job Recommendations:
+    1. Information Technology Application Manager [INFORMATION-TECHNOLOGY] — Match Score: 41.3% (Matched Skills: css, html; Missing: sql, sql server, agile, erp)
+    2. Full Stack Developer [INFORMATION-TECHNOLOGY] — Match Score: 35.5% (Matched Skills: css, html; Missing: javascript, mongodb, web applications, node.js)
+    3. UI/UX Engineer [INFORMATION-TECHNOLOGY] — Match Score: 34.7% (Matched Skills: css, html; Missing: javascript, react, git, figma)
+  Skill Gap Analysis (Target: Software Engineer): Readiness=0.0% (Developing / High Skill Gap)
+    - Matched Core Skills : 
+    - Missing Core Skills : python, java, git, agile, scrum, software engineer, c++, kanban, mysql, data structures
+  Resume Quality Score  : 24.4% | Suggestions (9):
+    * [Medium - Section Completeness] Missing or unclear resume sections: Projects, Certifications / Achievements. -> Add dedicated Projects, Certifications / Achievements section headers so ATS parsers can segment your profile accurately.
+    * [High - Impact Quantification] Only 0 measurable metric(s) detected in your resume. -> Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers.
+    * [Medium - Action Verb Strength] Passive phrasing detected: 'Responsible for'. -> Replace passive 'Responsible for...' with direct action verbs such as 'Engineered', 'Led', 'Managed', or 'Executed'.
+    * [Medium - Action Verb Strength] Passive phrasing detected: 'Worked on'. -> Replace generic 'Worked on...' with specific ownership verbs such as 'Developed', 'Built', 'Implemented', or 'Architected'.
+    * [Medium - Action Verb Strength] Passive phrasing detected: 'helped with'. -> Replace 'Helped with...' by stating your exact technical contribution (e.g., 'Collaborated to deliver', 'Co-developed').
+    * [Medium - Action Verb Strength] Passive phrasing detected: 'Assisted in'. -> Strengthen 'Assisted in...' by specifying the subsystem or task you owned directly.
+    * [Medium - Action Verb Strength] Passive phrasing detected: 'Duties included'. -> Replace 'Duties included...' with outcome-focused bullet points starting with strong past-tense action verbs.
+    * [High - Target Role Keywords (Software Engineer)] Missing high-frequency core keywords for Software Engineer: python, java, git, agile, scrum, software engineer. -> If you have hands-on familiarity with python, java, git, agile, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework.
+    * [High - Content Depth & Readability] Resume text is very brief (78 words). -> Expand your Experience and Projects sections with 3-4 concise bullet points per entry detailing the problem solved, tools used, and actual outcome.
+
+------------------------------------------------------------------------
+TEST CASE: TC_08_CAREER_SWITCHER_TARGET_COMPARISON — Python Backend & SQL Developer Comparing Data Engineer vs. HR Target Roles
+------------------------------------------------------------------------
+  Predicted Career Role : Data Engineer (Top-3: [{'role': 'Data Engineer', 'confidence_pct': 13.11}, {'role': 'Software Engineer', 'confidence_pct': 11.67}, {'role': 'Data Analyst', 'confidence_pct': 7.32}])
+  Predicted Macro Domain: INFORMATION-TECHNOLOGY
+  Extracted Skills (21): python, data analysis, sql, linux, mongodb, mysql, git, pandas, docker, flask, postgresql, rest apis, etl, backend, scripts, bash, rest, fastapi
+  Top 3 Job Recommendations:
+    1. Software Engineer [INFORMATION-TECHNOLOGY] — Match Score: 61.8% (Matched Skills: docker, git, mongodb, mysql, python; Missing: java, agile, scrum, software engineer)
+    2. Staff Data Engineer - People & Finance Tech (Remote) [FINANCE] — Match Score: 59.8% (Matched Skills: docker, etl, git, postgresql, python, rest; Missing: continuous improvement, elt, nosql, spark)
+    3. Database Administrator [INFORMATION-TECHNOLOGY] — Match Score: 57.8% (Matched Skills: indexing, mongodb, mysql, python, sql; Missing: oracle, backup, backup and recovery, sql server)
+  Skill Gap Analysis (Target: Data Engineer): Readiness=16.7% (Developing / High Skill Gap)
+    - Matched Core Skills : etl, python
+    - Missing Core Skills : spark, aws, warehousing, data warehousing, hadoop, big data, apache, azure
+  Contrast Target Role (Human Resources Specialist): Readiness=0.0% (Matched Core: None)
+  Resume Quality Score  : 41.1% | Suggestions (4):
+    * [Medium - Section Completeness] Missing or unclear resume sections: Projects, Certifications / Achievements. -> Add dedicated Projects, Certifications / Achievements section headers so ATS parsers can segment your profile accurately.
+    * [High - Impact Quantification] Only 1 measurable metric(s) detected in your resume. -> Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers.
+    * [High - Target Role Keywords (Data Engineer)] Missing high-frequency core keywords for Data Engineer: spark, aws, warehousing, data warehousing, hadoop, big data. -> If you have hands-on familiarity with spark, aws, warehousing, data warehousing, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework.
+    * [High - Content Depth & Readability] Resume text is very brief (111 words). -> Expand your Experience and Projects sections with 3-4 concise bullet points per entry detailing the problem solved, tools used, and actual outcome.
+

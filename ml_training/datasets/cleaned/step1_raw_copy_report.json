@@ -1,0 +1,101 @@
+{
+  "dataset.csv": {
+    "primary_source_copied": "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\dataset.csv",
+    "destination": "C:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\CareerMatch Ai\\ml_training\\datasets\\raw\\dataset.csv",
+    "size_bytes": 33997348,
+    "sha256": "4cdb4f20f883627df97da43cefbca33082a0fa45cd5ba5b4b27b63c17f213ba4",
+    "duplicate_source_locations_found": 3,
+    "all_source_copies_identical": true,
+    "source_locations": [
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\dataset.csv",
+      "c:\\Users\\Ahamed Hafil\\Downloads\\dataset.csv",
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\Datasets\\dataset.csv"
+    ],
+    "already_present_in_raw": false
+  },
+  "cv.csv": {
+    "primary_source_copied": "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\cv.csv",
+    "destination": "C:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\CareerMatch Ai\\ml_training\\datasets\\raw\\cv.csv",
+    "size_bytes": 194020617,
+    "sha256": "67c81a4761516113dbebcd8c6acc1b692c4b20e54341187ff864d2d637099640",
+    "duplicate_source_locations_found": 4,
+    "all_source_copies_identical": true,
+    "source_locations": [
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\cv.csv",
+      "c:\\Users\\Ahamed Hafil\\Downloads\\cv.csv",
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\cv.csv",
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\Datasets\\cv.csv"
+    ],
+    "already_present_in_raw": false
+  },
+  "job.csv": {
+    "primary_source_copied": "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\job.csv",
+    "destination": "C:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\CareerMatch Ai\\ml_training\\datasets\\raw\\job.csv",
+    "size_bytes": 32930476,
+    "sha256": "301a382ebec72d574817cc3d4b9ee34cf08e7f8ecdfa3d373142767fe4f9f789",
+    "duplicate_source_locations_found": 3,
+    "all_source_copies_identical": true,
+    "source_locations": [
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\job.csv",
+      "c:\\Users\\Ahamed Hafil\\Downloads\\job.csv",
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\Datasets\\job.csv"
+    ],
+    "already_present_in_raw": false
+  },
+  "matches.csv": {
+    "primary_source_copied": "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\matches.csv",
+    "destination": "C:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\CareerMatch Ai\\ml_training\\datasets\\raw\\matches.csv",
+    "size_bytes": 19704065,
+    "sha256": "4ae60b5b134146235148557268c5e04f1fc5e7579b73c4ab59cb01073bce3338",
+    "duplicate_source_locations_found": 3,
+    "all_source_copies_identical": true,
+    "source_locations": [
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\matches.csv",
+      "c:\\Users\\Ahamed Hafil\\Downloads\\matches.csv",
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\Datasets\\matches.csv"
+    ],
+    "already_present_in_raw": false
+  },
+  "User-data-10000.csv": {
+    "primary_source_copied": "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\User-data-10000.csv",
+    "destination": "C:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\CareerMatch Ai\\ml_training\\datasets\\raw\\User-data-10000.csv",
+    "size_bytes": 1997195,
+    "sha256": "8d36656d0327905a4a74fae9767ad3edb58c41811a2d74e6dac5f6c55e5bdc82",
+    "duplicate_source_locations_found": 3,
+    "all_source_copies_identical": true,
+    "source_locations": [
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\User-data-10000.csv",
+      "c:\\Users\\Ahamed Hafil\\Downloads\\User-data-10000.csv",
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\Datasets\\User-data-10000.csv"
+    ],
+    "already_present_in_raw": false
+  },
+  "jobs_data.csv": {
+    "primary_source_copied": "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\jobs_data.csv",
+    "destination": "C:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\CareerMatch Ai\\ml_training\\datasets\\raw\\jobs_data.csv",
+    "size_bytes": 4951,
+    "sha256": "5603a467a63cd32a77e25176506111cbab0c5e0e573d2e7240a9b7fffb50e4df",
+    "duplicate_source_locations_found": 3,
+    "all_source_copies_identical": true,
+    "source_locations": [
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\jobs_data.csv",
+      "c:\\Users\\Ahamed Hafil\\Downloads\\jobs_data.csv",
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\Datasets\\jobs_data.csv"
+    ],
+    "already_present_in_raw": false
+  },
+  "resume_feedback.csv": {
+    "primary_source_copied": "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\resume_feedback.csv",
+    "destination": "C:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\CareerMatch Ai\\ml_training\\datasets\\raw\\resume_feedback.csv",
+    "size_bytes": 17766,
+    "sha256": "ea25c0bc4388dedc01ddf3f0a48f785c80618bdd7cc525eb3146072dc23d2dce",
+    "duplicate_source_locations_found": 3,
+    "all_source_copies_identical": true,
+    "source_locations": [
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\resume_feedback.csv",
+      "c:\\Users\\Ahamed Hafil\\Downloads\\resume_feedback.csv",
+      "c:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\Datasets\\Datasets\\resume_feedback.csv"
+    ],
+    "already_present_in_raw": false
+  }
+}

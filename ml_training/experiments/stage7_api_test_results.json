@@ -1,0 +1,932 @@
+{
+  "swagger_and_health": {
+    "docs_http_status": 200,
+    "docs_html_bytes": 949,
+    "openapi_paths_count": 20,
+    "openapi_paths": [
+      "/api/v1/auth/register",
+      "/api/v1/auth/login",
+      "/api/v1/auth/me",
+      "/api/v1/analyze-resume",
+      "/api/v1/resume/analyze",
+      "/api/v1/recommend",
+      "/api/v1/jobs/recommend",
+      "/api/v1/jobs",
+      "/api/v1/jobs/match-score",
+      "/api/v1/skill-gap/analyze",
+      "/api/v1/skill-gap/roles",
+      "/api/v1/suggestions/generate",
+      "/api/v1/analysis-history",
+      "/api/v1/history",
+      "/api/v1/analysis/{analysis_id}",
+      "/api/v1/history/{analysis_id}",
+      "/api/v1/dashboard/summary",
+      "/api/v1/dashboard",
+      "/api/v1/health",
+      "/health"
+    ],
+    "health_response": {
+      "status": "healthy",
+      "service": "CareerMatch AI API",
+      "version": "1.0.0",
+      "models_loaded": true,
+      "indexed_jobs_count": 1197,
+      "curated_skills_count": 9474,
+      "benchmarked_roles_count": 30,
+      "excel_workbook_path": "C:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\CareerMatch Ai\\backend/storage/careermatch_database.xlsx",
+      "excel_workbook_initialized": true,
+      "excel_sheets_schema": [
+        "Users",
+        "ResumeDetails",
+        "AnalysisResults",
+        "JobRecommendations",
+        "AnalysisHistory"
+      ]
+    }
+  },
+  "auth_test": {
+    "register_status": 201,
+    "login_status": 200,
+    "user_a": {
+      "user_id": "usr_0d3ffceb51",
+      "full_name": "Ahamed Hafil",
+      "email": "ahamed.hafil.2887@careermatch.ai",
+      "target_role": "Data Scientist",
+      "created_at": "2026-11-09T05:41:27.157271+00:00",
+      "last_login_at": "2026-11-09T05:41:27.157271+00:00"
+    },
+    "jwt_token_prefix": "eyJhbGciOiJIUzI1NiIsInR5cCI6..."
+  },
+  "empty_dashboard_test": {
+    "user_email": "ahamed.hafil.2887@careermatch.ai",
+    "has_data": false,
+    "kpis": {
+      "total_resume_analyses": 0,
+      "recommended_jobs_count": 0,
+      "average_job_match_score": 0.0,
+      "total_identified_skills": 0
+    },
+    "latest_resume_overview": null,
+    "top_job_recommendations": [],
+    "skills_distribution": [],
+    "recent_analyses": [],
+    "recent_activities": []
+  },
+  "valid_pdf_analysis": {
+    "http_status": 200,
+    "analysis_id": "anl_2f05b5a581",
+    "classification": {
+      "predicted_career_role": "Data Scientist",
+      "role_confidence_percentage": 38.71,
+      "top_3_predicted_roles": [
+        {
+          "role": "Data Scientist",
+          "confidence_percentage": 38.71
+        },
+        {
+          "role": "Machine Learning Engineer",
+          "confidence_percentage": 20.84
+        },
+        {
+          "role": "Data Engineer",
+          "confidence_percentage": 15.98
+        }
+      ],
+      "predicted_macro_domain": "INFORMATION-TECHNOLOGY"
+    },
+    "skills_count": 32,
+    "top_skills": [
+      "python",
+      "machine learning",
+      "sql",
+      "deep learning",
+      "natural language processing",
+      "data science",
+      "power bi",
+      "artificial intelligence",
+      "tableau",
+      "tensorflow",
+      "scikit-learn",
+      "pytorch",
+      "aws",
+      "numpy",
+      "git"
+    ],
+    "resume_quality_score": 66.2,
+    "top_2_jobs": [
+      {
+        "job_id": "role_job_008",
+        "job_title": "Machine Learning Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "required_skills": [
+          "python",
+          "scikit-learn",
+          "tensorflow",
+          "machine learning models",
+          "machine learning engineer",
+          "feature engineering",
+          "data scientist",
+          "pytorch",
+          "pandas",
+          "numpy",
+          "r",
+          "natural",
+          "natural language processing",
+          "production",
+          "deep learning",
+          "matplotlib"
+        ],
+        "matched_skills": [
+          "data scientist",
+          "deep learning",
+          "machine learning engineer",
+          "machine learning models",
+          "natural",
+          "natural language processing",
+          "numpy",
+          "pandas",
+          "python",
+          "pytorch",
+          "r",
+          "scikit-learn",
+          "tensorflow"
+        ],
+        "missing_skills": [
+          "feature engineering",
+          "production",
+          "matplotlib"
+        ],
+        "match_score_percentage": 99.0,
+        "component_breakdown": {
+          "skill_coverage_pct": 100.0,
+          "semantic_similarity_pct": 100.0,
+          "domain_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "description_excerpt": "If you re passionate about AI research we need your expertise to help us deliver impactful products as a Machine Learning Engineer."
+      },
+      {
+        "job_id": "role_job_002",
+        "job_title": "Data Scientist",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "required_skills": [
+          "python",
+          "data visualization",
+          "tableau",
+          "r",
+          "tensorflow",
+          "scikit-learn",
+          "sql",
+          "statistics",
+          "matplotlib",
+          "data scientist",
+          "seaborn",
+          "deep learning",
+          "power bi",
+          "data analyst",
+          "predict",
+          "regression"
+        ],
+        "matched_skills": [
+          "data scientist",
+          "deep learning",
+          "power bi",
+          "python",
+          "r",
+          "scikit-learn",
+          "sql",
+          "tableau",
+          "tensorflow"
+        ],
+        "missing_skills": [
+          "data visualization",
+          "statistics",
+          "matplotlib",
+          "seaborn",
+          "data analyst",
+          "predict",
+          "regression"
+        ],
+        "match_score_percentage": 88.8,
+        "component_breakdown": {
+          "skill_coverage_pct": 75.0,
+          "semantic_similarity_pct": 100.0,
+          "domain_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "description_excerpt": "We re seeking a talented Data Scientist to work on AI model development and bring new ideas to life."
+      }
+    ],
+    "skill_gap_summary": {
+      "target_role": "Data Scientist",
+      "role_readiness_percentage": 60.0,
+      "matched_skills": [
+        "python",
+        "tableau",
+        "r",
+        "tensorflow",
+        "scikit-learn",
+        "sql",
+        "data scientist",
+        "deep learning",
+        "power bi",
+        "machine learning models",
+        "pandas"
+      ],
+      "missing_critical_skills": [
+        "data visualization",
+        "statistics",
+        "matplotlib"
+      ]
+    },
+    "storage": {
+      "persisted": true,
+      "resume_id": "res_faf4478a7f",
+      "analysis_id": "anl_2f05b5a581",
+      "history_id": "hst_6d41b41079",
+      "analyzed_at": "2026-11-09T05:41:27.584679+00:00"
+    }
+  },
+  "invalid_upload_tests": {
+    "non_pdf_file": {
+      "http_status": 422,
+      "detail": "Invalid file format. Only PDF (.pdf) resume files are accepted."
+    },
+    "scanned_blank_pdf": {
+      "http_status": 422,
+      "detail": "Unable to extract sufficient selectable text from this PDF (fewer than 15 words detected). This file appears to be a scanned image PDF without a text layer, and OCR is not enabled. Please upload a text-selectable PDF exported from Word, Google Docs, or LaTeX."
+    }
+  },
+  "job_recommendation_test": {
+    "http_status": 200,
+    "top_3_recommendations": [
+      {
+        "job_id": "role_job_018",
+        "job_title": "Full Stack Developer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "required_skills": [
+          "javascript",
+          "mongodb",
+          "web applications",
+          "node.js",
+          "mysql",
+          "full stack",
+          "css",
+          "react",
+          "agile",
+          "scrum",
+          "kanban",
+          "database management",
+          "html",
+          "postgresql",
+          "express.js",
+          "git"
+        ],
+        "matched_skills": [
+          "javascript",
+          "node.js",
+          "postgresql",
+          "react"
+        ],
+        "missing_skills": [
+          "mongodb",
+          "web applications",
+          "mysql",
+          "full stack",
+          "css",
+          "agile",
+          "scrum",
+          "kanban",
+          "database management",
+          "html"
+        ],
+        "match_score_percentage": 70.0,
+        "component_breakdown": {
+          "skill_coverage_pct": 33.3,
+          "semantic_similarity_pct": 100.0,
+          "domain_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "description_excerpt": "If you re passionate about cloud technologies we need your expertise to help us deliver impactful products as a Full Stack Developer."
+      },
+      {
+        "job_id": "role_job_001",
+        "job_title": "Software Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "required_skills": [
+          "python",
+          "java",
+          "git",
+          "agile",
+          "scrum",
+          "software engineer",
+          "c++",
+          "kanban",
+          "mysql",
+          "data structures",
+          "mongodb",
+          "spring",
+          "docker",
+          "javascript",
+          "software solutions",
+          "aws"
+        ],
+        "matched_skills": [
+          "aws",
+          "docker",
+          "javascript"
+        ],
+        "missing_skills": [
+          "python",
+          "java",
+          "git",
+          "agile",
+          "scrum",
+          "software engineer",
+          "c++",
+          "kanban",
+          "mysql",
+          "data structures"
+        ],
+        "match_score_percentage": 49.4,
+        "component_breakdown": {
+          "skill_coverage_pct": 25.0,
+          "semantic_similarity_pct": 43.9,
+          "domain_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "description_excerpt": "We need a Software Engineer to enhance our team s technical capabilities and contribute to solving complex business challenges."
+      },
+      {
+        "job_id": "role_job_016",
+        "job_title": "Blockchain Developer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "required_skills": [
+          "solidity",
+          "ethereum",
+          "javascript",
+          "web3.js",
+          "truffle",
+          "supply chain",
+          "smart contracts",
+          "supply chain management",
+          "chain management",
+          "python",
+          "hyperledger",
+          "cryptography",
+          "consensus algorithms",
+          "agile",
+          "scrum",
+          "kanban"
+        ],
+        "matched_skills": [
+          "javascript"
+        ],
+        "missing_skills": [
+          "solidity",
+          "ethereum",
+          "web3.js",
+          "truffle",
+          "supply chain",
+          "smart contracts",
+          "supply chain management",
+          "chain management",
+          "python",
+          "hyperledger"
+        ],
+        "match_score_percentage": 46.5,
+        "component_breakdown": {
+          "skill_coverage_pct": 8.3,
+          "semantic_similarity_pct": 59.2,
+          "domain_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "description_excerpt": "Be part of a passionate team at the forefront of data analysis as a Blockchain Developer delivering solutions that shape the future."
+      }
+    ],
+    "catalog_finance_jobs_sample": [
+      {
+        "job_id": "3651735073",
+        "job_title": "Director of Finance",
+        "category": "FINANCE",
+        "years_required": 8.0,
+        "education_requirement": "MBA, Bachelor's Degree",
+        "required_skills": [
+          "financial management",
+          "accounting",
+          "gaap principles",
+          "budgeting",
+          "forecasting",
+          "financial statement preparation",
+          "cash flow management",
+          "accounts payable",
+          "internal controls",
+          "risk management",
+          "excel",
+          "microsoft office suite",
+          "negotiating skills",
+          "attention to detail",
+          "self-motivated"
+        ],
+        "description_excerpt": "JOB DESCRIPTIONJOB TITLE DIRECTOR OF FINANCEREPORTS TO CEO SVDP-DETROITFLSA STATUS EXEMPT SUMMARYTHE SOCIETY OF ST. VINCENT DE PAUL DETROIT EXISTS TO BUILD A MORE EQUITABLE AND COMPASSIONATE WORLD THROUGH MEANINGFUL PERSONAL RELATIONSHIPS PROVIDING WHATEVER IS NEEDED TO HELP OUR NEIGHBORS GET BACK O"
+      },
+      {
+        "job_id": "3884436115",
+        "job_title": "Oracle Finance  Fusion Lead",
+        "category": "FINANCE",
+        "years_required": 5.0,
+        "education_requirement": "Bachelor's Degree",
+        "required_skills": [
+          "communication skills",
+          "relationship building",
+          "oracle hr",
+          "oracle applications",
+          "integration techniques",
+          "oracle fusion technology",
+          "general ledger",
+          "fixed assets",
+          "cash management",
+          "erp systems",
+          "business process consulting",
+          "relevant certifications in oracle finance",
+          "active listening",
+          "independence"
+        ],
+        "description_excerpt": "COMPANY DESCRIPTIONTRUGLOBAL IS A GLOBAL IT CONSULTING AND PROFESSIONAL SERVICES COMPANY BASED IN SAN JOSE CA. WE SPECIALIZE IN DELIVERING HIGH-QUALITY AND ROBUST IT SOLUTIONS THAT LEVERAGE THE LATEST TECHNOLOGIES AND BEST PRACTICES. OUR TEAM IS PASSIONATE ABOUT TECHNOLOGY AND HAS EXTENSIVE CORPORAT"
+      }
+    ]
+  },
+  "job_match_score_test": {
+    "job_id": "custom_job",
+    "job_title": "Senior Machine Learning Engineer",
+    "job_category": "INFORMATION-TECHNOLOGY",
+    "match_score_percentage": 85.0,
+    "ml_regressor_benchmark_score_pct": 74.9,
+    "ml_match_tier": "strong_positive",
+    "alignment_level": "Strong Alignment",
+    "component_scores": {
+      "skill_coverage_percentage": 66.7,
+      "semantic_similarity_percentage": 100.0,
+      "domain_alignment_percentage": 100.0,
+      "experience_alignment_percentage": 100.0
+    },
+    "matched_skills": [
+      "aws",
+      "machine learning",
+      "python",
+      "pytorch",
+      "sql",
+      "tensorflow"
+    ],
+    "missing_skills": [
+      "deep learning",
+      "docker",
+      "kubernetes"
+    ],
+    "score_explanation": "Your profile achieves a 85.0% requirement alignment score with 'Senior Machine Learning Engineer'. You matched 6 of 9 core job skills (66.7% skill coverage), with 100.0% semantic content similarity and 100.0% experience alignment. Note: This score measures technical and profile requirement alignment only, and is NOT a probability of being hired.",
+    "disclaimer": "This score represents Resume-to-Job Requirement Alignment (0-100%) and is NOT the probability of being hired."
+  },
+  "skill_gap_test": {
+    "http_status": 200,
+    "target_role": "Data Scientist",
+    "role_readiness_percentage": 23.3,
+    "readiness_level": "Developing / High Skill Gap",
+    "matched_skills": [
+      "python",
+      "scikit-learn",
+      "sql",
+      "pandas"
+    ],
+    "missing_critical_skills": [
+      "data visualization",
+      "tableau",
+      "r",
+      "tensorflow",
+      "statistics",
+      "matplotlib",
+      "data scientist"
+    ],
+    "learning_recommendations": [
+      {
+        "skill": "data visualization",
+        "priority": "High Priority (Core Role Skill)",
+        "step_order": 1,
+        "actionable_plan": "Build a verifiable portfolio module demonstrating practical proficiency in data visualization for Data Scientist workflows."
+      },
+      {
+        "skill": "tableau",
+        "priority": "High Priority (Core Role Skill)",
+        "step_order": 2,
+        "actionable_plan": "Create interactive business intelligence dashboards and KPI scorecards in Tableau."
+      },
+      {
+        "skill": "r",
+        "priority": "High Priority (Core Role Skill)",
+        "step_order": 3,
+        "actionable_plan": "Build a verifiable portfolio module demonstrating practical proficiency in r for Data Scientist workflows."
+      }
+    ],
+    "total_supported_roles": 30
+  },
+  "resume_suggestions_test": {
+    "target_role": "Full Stack Developer",
+    "overall_resume_quality_score": 25.2,
+    "dimension_scores": {
+      "section_completeness_score": 66.7,
+      "role_keyword_alignment_score": 10.0,
+      "quantified_impact_score": 0.0,
+      "action_verb_quality_score": 20.0,
+      "length_and_structure_score": 25.0
+    },
+    "diagnostics": {
+      "word_count": 36,
+      "present_sections": [
+        "Summary / Objective",
+        "Work Experience",
+        "Education",
+        "Technical Skills"
+      ],
+      "missing_sections": [
+        "Projects",
+        "Certifications / Achievements"
+      ],
+      "quantified_metrics_found": [],
+      "strong_action_verbs_used": [],
+      "weak_phrases_detected": [
+        "Responsible for",
+        "Worked on",
+        "helped with"
+      ]
+    },
+    "missing_role_keywords": [
+      "javascript",
+      "mongodb",
+      "web applications",
+      "node.js",
+      "mysql",
+      "full stack",
+      "react",
+      "agile"
+    ],
+    "matched_role_keywords": [
+      "css",
+      "html"
+    ],
+    "suggestions": [
+      {
+        "category": "Section Completeness",
+        "priority": "Medium",
+        "issue": "Missing or unclear resume sections: Projects, Certifications / Achievements.",
+        "recommendation": "Add dedicated Projects, Certifications / Achievements section headers so ATS parsers can segment your profile accurately."
+      },
+      {
+        "category": "Impact Quantification",
+        "priority": "High",
+        "issue": "Only 0 measurable metric(s) detected in your resume.",
+        "recommendation": "Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers."
+      },
+      {
+        "category": "Action Verb Strength",
+        "priority": "Medium",
+        "issue": "Passive phrasing detected: 'Responsible for'.",
+        "recommendation": "Replace passive 'Responsible for...' with direct action verbs such as 'Engineered', 'Led', 'Managed', or 'Executed'."
+      },
+      {
+        "category": "Action Verb Strength",
+        "priority": "Medium",
+        "issue": "Passive phrasing detected: 'Worked on'.",
+        "recommendation": "Replace generic 'Worked on...' with specific ownership verbs such as 'Developed', 'Built', 'Implemented', or 'Architected'."
+      },
+      {
+        "category": "Action Verb Strength",
+        "priority": "Medium",
+        "issue": "Passive phrasing detected: 'helped with'.",
+        "recommendation": "Replace 'Helped with...' by stating your exact technical contribution (e.g., 'Collaborated to deliver', 'Co-developed')."
+      },
+      {
+        "category": "Target Role Keywords (Full Stack Developer)",
+        "priority": "High",
+        "issue": "Missing high-frequency core keywords for Full Stack Developer: javascript, mongodb, web applications, node.js, mysql, full stack.",
+        "recommendation": "If you have hands-on familiarity with javascript, mongodb, web applications, node.js, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework."
+      },
+      {
+        "category": "Content Depth & Readability",
+        "priority": "High",
+        "issue": "Resume text is very brief (36 words).",
+        "recommendation": "Expand your Experience and Projects sections with 3-4 concise bullet points per entry detailing the problem solved, tools used, and actual outcome."
+      }
+    ],
+    "integrity_note": "All suggestions are derived strictly from the uploaded resume content and target role benchmarks without fabricating qualifications or experience."
+  },
+  "history_and_isolation_test": {
+    "user_a_history_count": 1,
+    "user_b_history_count": 0,
+    "detail_fetch_analysis_id": "anl_2f05b5a581",
+    "cross_user_delete_blocked_status": 403,
+    "cross_user_delete_detail": "You are not authorized to delete another user's analysis record."
+  },
+  "dashboard_live_test": {
+    "user_email": "ahamed.hafil.2887@careermatch.ai",
+    "has_data": true,
+    "kpis": {
+      "total_resume_analyses": 1,
+      "recommended_jobs_count": 10,
+      "average_job_match_score": 64.5,
+      "total_identified_skills": 32
+    },
+    "latest_resume_overview": {
+      "analysis_id": "anl_2f05b5a581",
+      "filename": "Ahamed_Hafil_DataScientist.pdf",
+      "predicted_role": "Data Scientist",
+      "predicted_domain": "INFORMATION-TECHNOLOGY",
+      "overall_resume_score": 66.2,
+      "top_match_score_pct": 99.0,
+      "top_skills": [
+        "python",
+        "machine learning",
+        "sql",
+        "deep learning",
+        "natural language processing",
+        "data science",
+        "power bi",
+        "artificial intelligence"
+      ],
+      "uploaded_at": "2026-11-09T05:41:27.584679+00:00"
+    },
+    "top_job_recommendations": [
+      {
+        "job_id": "role_job_008",
+        "job_title": "Machine Learning Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "match_score_percentage": 99.0,
+        "matched_skills": [
+          "data scientist",
+          "deep learning",
+          "machine learning engineer",
+          "machine learning models",
+          "natural",
+          "natural language processing",
+          "numpy",
+          "pandas",
+          "python",
+          "pytorch",
+          "r",
+          "scikit-learn",
+          "tensorflow"
+        ],
+        "missing_skills": [
+          "feature engineering",
+          "production",
+          "matplotlib"
+        ]
+      },
+      {
+        "job_id": "role_job_002",
+        "job_title": "Data Scientist",
+        "category": "INFORMATION-TECHNOLOGY",
+        "match_score_percentage": 88.8,
+        "matched_skills": [
+          "data scientist",
+          "deep learning",
+          "power bi",
+          "python",
+          "r",
+          "scikit-learn",
+          "sql",
+          "tableau",
+          "tensorflow"
+        ],
+        "missing_skills": [
+          "data visualization",
+          "statistics",
+          "matplotlib",
+          "seaborn",
+          "data analyst",
+          "predict",
+          "regression"
+        ]
+      },
+      {
+        "job_id": "role_job_027",
+        "job_title": "AI Researcher",
+        "category": "INFORMATION-TECHNOLOGY",
+        "match_score_percentage": 69.3,
+        "matched_skills": [
+          "deep learning",
+          "natural",
+          "natural language processing",
+          "python",
+          "pytorch",
+          "tensorflow"
+        ],
+        "missing_skills": [
+          "vision",
+          "computer vision",
+          "image",
+          "reinforcement learning",
+          "transformers",
+          "gans",
+          "conferences",
+          "classification",
+          "sentiment analysis",
+          "object detection"
+        ]
+      },
+      {
+        "job_id": "role_job_004",
+        "job_title": "Data Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "match_score_percentage": 67.0,
+        "matched_skills": [
+          "apache",
+          "aws",
+          "etl",
+          "python",
+          "spark",
+          "sql"
+        ],
+        "missing_skills": [
+          "warehousing",
+          "data warehousing",
+          "hadoop",
+          "big data",
+          "azure",
+          "data engineer",
+          "redshift",
+          "data pipelines",
+          "data quality",
+          "data processing"
+        ]
+      },
+      {
+        "job_id": "role_job_005",
+        "job_title": "Data Analyst",
+        "category": "INFORMATION-TECHNOLOGY",
+        "match_score_percentage": 61.5,
+        "matched_skills": [
+          "bi",
+          "power bi",
+          "python",
+          "r",
+          "sql",
+          "tableau"
+        ],
+        "missing_skills": [
+          "data visualization",
+          "excel",
+          "dashboards",
+          "data analyst",
+          "regression",
+          "hypothesis testing",
+          "statistical analysis",
+          "business intelligence",
+          "statistics",
+          "data modeling"
+        ]
+      }
+    ],
+    "skills_distribution": [
+      {
+        "category": "Data Science, AI & Analytics",
+        "skill_count": 17,
+        "percentage": 53.1
+      },
+      {
+        "category": "Business, Finance & Domain Skills",
+        "skill_count": 8,
+        "percentage": 25.0
+      },
+      {
+        "category": "Programming & Software Engineering",
+        "skill_count": 4,
+        "percentage": 12.5
+      },
+      {
+        "category": "Cloud, DevOps, DB & QA",
+        "skill_count": 3,
+        "percentage": 9.4
+      }
+    ],
+    "recent_analyses": [
+      {
+        "history_id": "hst_6d41b41079",
+        "analysis_id": "anl_2f05b5a581",
+        "resume_id": "res_faf4478a7f",
+        "user_id": "usr_0d3ffceb51",
+        "user_email": "ahamed.hafil.2887@careermatch.ai",
+        "filename": "Ahamed_Hafil_DataScientist.pdf",
+        "predicted_role": "Data Scientist",
+        "predicted_domain": "INFORMATION-TECHNOLOGY",
+        "overall_resume_score": 66.2,
+        "top_match_score_pct": 99,
+        "recommended_jobs_count": 10,
+        "skills_identified_count": 32,
+        "status": "Completed",
+        "created_at": "2026-11-09T05:41:27.584679+00:00"
+      }
+    ],
+    "recent_activities": [
+      {
+        "activity_id": "act_hst_6d41b41079",
+        "type": "resume_analyzed",
+        "title": "Analyzed Ahamed_Hafil_DataScientist.pdf",
+        "description": "Predicted role: Data Scientist | Resume score: 66.2% | Top job match: 99%",
+        "timestamp": "2026-11-09T05:41:27.584679+00:00"
+      }
+    ]
+  },
+  "excel_workbook_verification": {
+    "workbook_path": "C:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\CareerMatch Ai\\backend/storage/careermatch_database.xlsx",
+    "sheets": {
+      "Users": {
+        "columns": [
+          "user_id",
+          "full_name",
+          "email",
+          "password_hash",
+          "target_role",
+          "created_at",
+          "last_login_at"
+        ],
+        "row_count": 2
+      },
+      "ResumeDetails": {
+        "columns": [
+          "resume_id",
+          "user_id",
+          "user_email",
+          "filename",
+          "file_size_bytes",
+          "word_count",
+          "extracted_skills_json",
+          "education_summary",
+          "experience_years",
+          "uploaded_at"
+        ],
+        "row_count": 1
+      },
+      "AnalysisResults": {
+        "columns": [
+          "analysis_id",
+          "resume_id",
+          "user_id",
+          "user_email",
+          "predicted_role",
+          "role_confidence_pct",
+          "top_3_roles_json",
+          "predicted_domain",
+          "overall_resume_score",
+          "role_readiness_pct",
+          "skill_gap_json",
+          "suggestions_json",
+          "analyzed_at"
+        ],
+        "row_count": 1
+      },
+      "JobRecommendations": {
+        "columns": [
+          "recommendation_id",
+          "analysis_id",
+          "user_id",
+          "job_id",
+          "job_title",
+          "category",
+          "match_score_pct",
+          "matched_skills_json",
+          "missing_skills_json",
+          "created_at"
+        ],
+        "row_count": 10
+      },
+      "AnalysisHistory": {
+        "columns": [
+          "history_id",
+          "analysis_id",
+          "resume_id",
+          "user_id",
+          "user_email",
+          "filename",
+          "predicted_role",
+          "predicted_domain",
+          "overall_resume_score",
+          "top_match_score_pct",
+          "recommended_jobs_count",
+          "skills_identified_count",
+          "status",
+          "created_at"
+        ],
+        "row_count": 1
+      }
+    }
+  }
+}

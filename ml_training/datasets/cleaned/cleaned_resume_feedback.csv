@@ -1,0 +1,151 @@
+feedback_id,input_text,target_suggestions
+fb_001,"Resume: Developer skilled in C++, Scrum, Flask, Django with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of React, Django, Scrum and team-based development.","1. Add certifications or coursework in React.
+2. Showcase projects built with Django.
+3. Highlight achievements in Scrum."
+fb_002,"Resume: Developer skilled in C++, Linux, React, Java with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Agile, Java, Git and team-based development.","1. Add certifications or coursework in Agile.
+2. Showcase projects built with Java.
+3. Highlight achievements in Git."
+fb_003,"Resume: Developer skilled in React, Kubernetes, Git, SQL with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Scrum, React, Django and team-based development.","1. Include teamwork experience in Scrum environments.
+2. List contributions using React.
+3. Demonstrate impact with measurable results."
+fb_004,"Resume: Developer skilled in AWS, Node.js, Kubernetes, Agile with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of REST APIs, SQL, Git and team-based development.","1. Add certifications or coursework in REST APIs.
+2. Showcase projects built with SQL.
+3. Highlight achievements in Git."
+fb_005,"Resume: Developer skilled in AWS, Linux, Django, Java with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Agile, React, SQL and team-based development.","1. Emphasize your experience with Agile.
+2. Mention any projects involving React.
+3. Add examples of using SQL."
+fb_006,"Resume: Developer skilled in Java, C++, Scrum, Git with experience building applications and collaborating on software projects. Job: Frontend Developer requiring knowledge of Django, Java, Scrum and team-based development.","1. Include teamwork experience in Django environments.
+2. List contributions using Java.
+3. Demonstrate impact with measurable results."
+fb_007,"Resume: Developer skilled in Java, C++, Python, React with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of Django, SQL, Git and team-based development.","1. Include teamwork experience in Django environments.
+2. List contributions using SQL.
+3. Demonstrate impact with measurable results."
+fb_008,"Resume: Developer skilled in Java, Agile, AWS, SQL with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of REST APIs, Scrum, React and team-based development.","1. Emphasize your experience with REST APIs.
+2. Mention any projects involving Scrum.
+3. Add examples of using React."
+fb_009,"Resume: Developer skilled in Git, Linux, AWS, C++ with experience building applications and collaborating on software projects. Job: Frontend Developer requiring knowledge of Kubernetes, Agile, AWS and team-based development.","1. Emphasize your experience with Kubernetes.
+2. Mention any projects involving Agile.
+3. Add examples of using AWS."
+fb_010,"Resume: Developer skilled in Git, Scrum, Node.js, Java with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Git, React, Agile and team-based development.","1. Include teamwork experience in Git environments.
+2. List contributions using React.
+3. Demonstrate impact with measurable results."
+fb_011,"Resume: Developer skilled in Agile, C++, Kubernetes, Git with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of SQL, REST APIs, React and team-based development.","1. Emphasize your experience with SQL.
+2. Mention any projects involving REST APIs.
+3. Add examples of using React."
+fb_012,"Resume: Developer skilled in Java, Flask, Agile, React with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of Agile, SQL, Git and team-based development.","1. Emphasize your experience with Agile.
+2. Mention any projects involving SQL.
+3. Add examples of using Git."
+fb_013,"Resume: Developer skilled in React, AWS, Linux, Python with experience building applications and collaborating on software projects. Job: Frontend Developer requiring knowledge of React, SQL, Agile and team-based development.","1. Include teamwork experience in React environments.
+2. List contributions using SQL.
+3. Demonstrate impact with measurable results."
+fb_014,"Resume: Developer skilled in Docker, Agile, C++, Git with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Git, AWS, Django and team-based development.","1. Include teamwork experience in Git environments.
+2. List contributions using AWS.
+3. Demonstrate impact with measurable results."
+fb_015,"Resume: Developer skilled in Agile, Java, Scrum, Git with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Django, Git, Kubernetes and team-based development.","1. Include teamwork experience in Django environments.
+2. List contributions using Git.
+3. Demonstrate impact with measurable results."
+fb_016,"Resume: Developer skilled in Kubernetes, Python, Agile, Linux with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of AWS, Agile, React and team-based development.","1. Add certifications or coursework in AWS.
+2. Showcase projects built with Agile.
+3. Highlight achievements in React."
+fb_017,"Resume: Developer skilled in React, Java, C++, Scrum with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of Agile, React, Java and team-based development.","1. Emphasize your experience with Agile.
+2. Mention any projects involving React.
+3. Add examples of using Java."
+fb_018,"Resume: Developer skilled in Docker, Node.js, Kubernetes, Java with experience building applications and collaborating on software projects. Job: Frontend Developer requiring knowledge of Django, Kubernetes, Java and team-based development.","1. Emphasize your experience with Django.
+2. Mention any projects involving Kubernetes.
+3. Add examples of using Java."
+fb_019,"Resume: Developer skilled in Java, AWS, Docker, Flask with experience building applications and collaborating on software projects. Job: Frontend Developer requiring knowledge of Agile, React, Kubernetes and team-based development.","1. Include teamwork experience in Agile environments.
+2. List contributions using React.
+3. Demonstrate impact with measurable results."
+fb_020,"Resume: Developer skilled in Kubernetes, Agile, Node.js, Flask with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of REST APIs, Kubernetes, CI/CD and team-based development.","1. Emphasize your experience with REST APIs.
+2. Mention any projects involving Kubernetes.
+3. Add examples of using CI/CD."
+fb_021,"Resume: Developer skilled in SQL, C++, Git, Linux with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of Scrum, Agile, Java and team-based development.","1. Emphasize your experience with Scrum.
+2. Mention any projects involving Agile.
+3. Add examples of using Java."
+fb_022,"Resume: Developer skilled in Java, React, C++, Docker with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of React, Agile, Kubernetes and team-based development.","1. Include teamwork experience in React environments.
+2. List contributions using Agile.
+3. Demonstrate impact with measurable results."
+fb_023,"Resume: Developer skilled in C++, Kubernetes, Django, Scrum with experience building applications and collaborating on software projects. Job: Frontend Developer requiring knowledge of SQL, Scrum, Agile and team-based development.","1. Include teamwork experience in SQL environments.
+2. List contributions using Scrum.
+3. Demonstrate impact with measurable results."
+fb_024,"Resume: Developer skilled in Linux, Python, Django, C++ with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Kubernetes, CI/CD, SQL and team-based development.","1. Include teamwork experience in Kubernetes environments.
+2. List contributions using CI/CD.
+3. Demonstrate impact with measurable results."
+fb_025,"Resume: Developer skilled in React, Linux, Scrum, Python with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Scrum, AWS, Agile and team-based development.","1. Add certifications or coursework in Scrum.
+2. Showcase projects built with AWS.
+3. Highlight achievements in Agile."
+fb_026,"Resume: Developer skilled in Linux, C++, SQL, Django with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of Java, Kubernetes, SQL and team-based development.","1. Emphasize your experience with Java.
+2. Mention any projects involving Kubernetes.
+3. Add examples of using SQL."
+fb_027,"Resume: Developer skilled in Node.js, C++, Git, Flask with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of REST APIs, CI/CD, Agile and team-based development.","1. Emphasize your experience with REST APIs.
+2. Mention any projects involving CI/CD.
+3. Add examples of using Agile."
+fb_028,"Resume: Developer skilled in Python, Node.js, React, AWS with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of CI/CD, Django, AWS and team-based development.","1. Include teamwork experience in CI/CD environments.
+2. List contributions using Django.
+3. Demonstrate impact with measurable results."
+fb_029,"Resume: Developer skilled in Java, AWS, Flask, Node.js with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of Java, SQL, Django and team-based development.","1. Add certifications or coursework in Java.
+2. Showcase projects built with SQL.
+3. Highlight achievements in Django."
+fb_030,"Resume: Developer skilled in Kubernetes, Python, AWS, React with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of REST APIs, Java, CI/CD and team-based development.","1. Emphasize your experience with REST APIs.
+2. Mention any projects involving Java.
+3. Add examples of using CI/CD."
+fb_031,"Resume: Developer skilled in Agile, React, Docker, Linux with experience building applications and collaborating on software projects. Job: Frontend Developer requiring knowledge of CI/CD, REST APIs, SQL and team-based development.","1. Emphasize your experience with CI/CD.
+2. Mention any projects involving REST APIs.
+3. Add examples of using SQL."
+fb_032,"Resume: Developer skilled in Scrum, AWS, Python, Java with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Git, Agile, SQL and team-based development.","1. Add certifications or coursework in Git.
+2. Showcase projects built with Agile.
+3. Highlight achievements in SQL."
+fb_033,"Resume: Developer skilled in Scrum, Node.js, AWS, SQL with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of SQL, CI/CD, React and team-based development.","1. Include teamwork experience in SQL environments.
+2. List contributions using CI/CD.
+3. Demonstrate impact with measurable results."
+fb_034,"Resume: Developer skilled in Java, Docker, AWS, Git with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of Django, Scrum, Git and team-based development.","1. Emphasize your experience with Django.
+2. Mention any projects involving Scrum.
+3. Add examples of using Git."
+fb_035,"Resume: Developer skilled in Django, AWS, Kubernetes, Docker with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Scrum, REST APIs, SQL and team-based development.","1. Add certifications or coursework in Scrum.
+2. Showcase projects built with REST APIs.
+3. Highlight achievements in SQL."
+fb_036,"Resume: Developer skilled in Java, Node.js, Git, Django with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Django, Kubernetes, AWS and team-based development.","1. Add certifications or coursework in Django.
+2. Showcase projects built with Kubernetes.
+3. Highlight achievements in AWS."
+fb_037,"Resume: Developer skilled in React, Django, Java, Git with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Django, Agile, Git and team-based development.","1. Emphasize your experience with Django.
+2. Mention any projects involving Agile.
+3. Add examples of using Git."
+fb_038,"Resume: Developer skilled in Node.js, Scrum, Django, Docker with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of Django, Kubernetes, CI/CD and team-based development.","1. Emphasize your experience with Django.
+2. Mention any projects involving Kubernetes.
+3. Add examples of using CI/CD."
+fb_039,"Resume: Developer skilled in Agile, Java, Docker, Kubernetes with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of Django, SQL, Agile and team-based development.","1. Add certifications or coursework in Django.
+2. Showcase projects built with SQL.
+3. Highlight achievements in Agile."
+fb_040,"Resume: Developer skilled in Git, Linux, Flask, Agile with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of React, AWS, Git and team-based development.","1. Emphasize your experience with React.
+2. Mention any projects involving AWS.
+3. Add examples of using Git."
+fb_041,"Resume: Developer skilled in Python, Django, SQL, Linux with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Java, Git, AWS and team-based development.","1. Include teamwork experience in Java environments.
+2. List contributions using Git.
+3. Demonstrate impact with measurable results."
+fb_042,"Resume: Developer skilled in Python, React, SQL, Django with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of Java, Scrum, CI/CD and team-based development.","1. Add certifications or coursework in Java.
+2. Showcase projects built with Scrum.
+3. Highlight achievements in CI/CD."
+fb_043,"Resume: Developer skilled in Django, Scrum, Linux, Python with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Scrum, Kubernetes, Django and team-based development.","1. Include teamwork experience in Scrum environments.
+2. List contributions using Kubernetes.
+3. Demonstrate impact with measurable results."
+fb_044,"Resume: Developer skilled in Docker, Java, AWS, Scrum with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of SQL, React, Git and team-based development.","1. Emphasize your experience with SQL.
+2. Mention any projects involving React.
+3. Add examples of using Git."
+fb_045,"Resume: Developer skilled in Linux, Agile, Docker, C++ with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Git, CI/CD, Scrum and team-based development.","1. Emphasize your experience with Git.
+2. Mention any projects involving CI/CD.
+3. Add examples of using Scrum."
+fb_046,"Resume: Developer skilled in Git, Linux, Node.js, Docker with experience building applications and collaborating on software projects. Job: ML Developer requiring knowledge of SQL, Django, REST APIs and team-based development.","1. Include teamwork experience in SQL environments.
+2. List contributions using Django.
+3. Demonstrate impact with measurable results."
+fb_047,"Resume: Developer skilled in Agile, Flask, Python, C++ with experience building applications and collaborating on software projects. Job: Frontend Developer requiring knowledge of CI/CD, Agile, SQL and team-based development.","1. Include teamwork experience in CI/CD environments.
+2. List contributions using Agile.
+3. Demonstrate impact with measurable results."
+fb_048,"Resume: Developer skilled in Kubernetes, Linux, Java, C++ with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of React, Kubernetes, Git and team-based development.","1. Add certifications or coursework in React.
+2. Showcase projects built with Kubernetes.
+3. Highlight achievements in Git."
+fb_049,"Resume: Developer skilled in Python, AWS, Django, C++ with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of Kubernetes, REST APIs, Git and team-based development.","1. Include teamwork experience in Kubernetes environments.
+2. List contributions using REST APIs.
+3. Demonstrate impact with measurable results."
+fb_050,"Resume: Developer skilled in C++, Kubernetes, Django, Docker with experience building applications and collaborating on software projects. Job: Backend Developer requiring knowledge of AWS, REST APIs, Git and team-based development.","1. Include teamwork experience in AWS environments.
+2. List contributions using REST APIs.
+3. Demonstrate impact with measurable results."

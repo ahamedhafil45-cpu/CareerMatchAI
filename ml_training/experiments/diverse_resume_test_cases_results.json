@@ -1,0 +1,2380 @@
+[
+  {
+    "test_id": "TC_01_DATA_SCIENTIST",
+    "persona": "Senior Data Scientist & Machine Learning Engineer",
+    "predicted_career_role": "Data Scientist",
+    "top_3_predicted_roles": [
+      {
+        "role": "Data Scientist",
+        "confidence_pct": 40.76
+      },
+      {
+        "role": "Machine Learning Engineer",
+        "confidence_pct": 18.19
+      },
+      {
+        "role": "Data Engineer",
+        "confidence_pct": 15.94
+      }
+    ],
+    "predicted_macro_domain": "INFORMATION-TECHNOLOGY",
+    "extracted_skill_count": 40,
+    "extracted_skills_sample": [
+      "python",
+      "machine learning",
+      "sql",
+      "deep learning",
+      "natural language processing",
+      "data science",
+      "power bi",
+      "tableau",
+      "tensorflow",
+      "scikit-learn",
+      "pytorch",
+      "aws",
+      "numpy",
+      "git",
+      "pandas",
+      "statistics",
+      "docker",
+      "spark"
+    ],
+    "extracted_skills_by_category": {
+      "Programming & Software Engineering": [
+        "python",
+        "sql",
+        "power bi"
+      ],
+      "Data Science, AI & Analytics": [
+        "machine learning",
+        "deep learning",
+        "natural language processing",
+        "data science",
+        "tableau",
+        "tensorflow",
+        "scikit-learn",
+        "pytorch",
+        "numpy",
+        "pandas",
+        "statistics",
+        "spark",
+        "etl",
+        "airflow",
+        "scipy",
+        "machine learning models",
+        "apache spark"
+      ],
+      "Cloud, DevOps, DB & QA": [
+        "aws",
+        "git",
+        "docker",
+        "a/b testing"
+      ],
+      "Business, Finance & Domain Skills": [
+        "dashboards",
+        "classification",
+        "natural",
+        "data scientist",
+        "data pipelines",
+        "bi",
+        "r",
+        "apache",
+        "sagemaker",
+        "fraud detection",
+        "xgboost",
+        "fintech",
+        "retention",
+        "prediction",
+        "real-time",
+        "processing"
+      ]
+    },
+    "top_recommended_jobs": [
+      {
+        "job_id": "role_job_008",
+        "job_title": "Machine Learning Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 99.0,
+        "component_breakdown": {
+          "skill_coverage_pct": 100.0,
+          "semantic_similarity_pct": 100.0,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "data scientist",
+          "deep learning",
+          "machine learning models",
+          "natural",
+          "natural language processing",
+          "numpy",
+          "pandas",
+          "python",
+          "pytorch",
+          "r",
+          "scikit-learn",
+          "tensorflow"
+        ],
+        "missing_skills": [
+          "machine learning engineer",
+          "feature engineering",
+          "production",
+          "matplotlib"
+        ]
+      },
+      {
+        "job_id": "role_job_002",
+        "job_title": "Data Scientist",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 89.5,
+        "component_breakdown": {
+          "skill_coverage_pct": 83.3,
+          "semantic_similarity_pct": 89.9,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "data scientist",
+          "deep learning",
+          "power bi",
+          "python",
+          "r",
+          "scikit-learn",
+          "sql",
+          "statistics",
+          "tableau",
+          "tensorflow"
+        ],
+        "missing_skills": [
+          "data visualization",
+          "matplotlib",
+          "seaborn",
+          "data analyst",
+          "predict",
+          "regression"
+        ]
+      },
+      {
+        "job_id": "role_job_027",
+        "job_title": "AI Researcher",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 74.4,
+        "component_breakdown": {
+          "skill_coverage_pct": 58.3,
+          "semantic_similarity_pct": 77.3,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "classification",
+          "deep learning",
+          "natural",
+          "natural language processing",
+          "python",
+          "pytorch",
+          "tensorflow"
+        ],
+        "missing_skills": [
+          "vision",
+          "computer vision",
+          "image",
+          "reinforcement learning",
+          "transformers",
+          "gans",
+          "conferences",
+          "sentiment analysis"
+        ]
+      }
+    ],
+    "skill_gap_analysis": {
+      "target_role": "Data Scientist",
+      "role_readiness_percentage": 70.0,
+      "matched_core_skills": [
+        "python",
+        "tableau",
+        "r",
+        "tensorflow",
+        "scikit-learn",
+        "sql",
+        "statistics",
+        "data scientist"
+      ],
+      "matched_secondary_skills": [
+        "deep learning",
+        "power bi",
+        "machine learning models",
+        "pandas",
+        "dashboards"
+      ],
+      "all_matched_skills": [
+        "python",
+        "tableau",
+        "r",
+        "tensorflow",
+        "scikit-learn",
+        "sql",
+        "statistics",
+        "data scientist",
+        "deep learning",
+        "power bi",
+        "machine learning models",
+        "pandas",
+        "dashboards"
+      ],
+      "missing_critical_skills": [
+        "data visualization",
+        "matplotlib"
+      ],
+      "missing_bonus_skills": [
+        "seaborn",
+        "data analyst",
+        "predict",
+        "regression",
+        "operations research"
+      ],
+      "additional_transferable_skills": [
+        "a/b testing",
+        "airflow",
+        "apache",
+        "apache spark",
+        "aws",
+        "bi",
+        "classification",
+        "data pipelines",
+        "data science",
+        "docker",
+        "etl",
+        "fintech",
+        "fraud detection",
+        "git",
+        "machine learning"
+      ],
+      "readiness_level": "Strong Readiness"
+    },
+    "secondary_role_skill_gap_comparison": null,
+    "resume_suggestions": {
+      "overall_resume_quality_score": 79.5,
+      "dimension_scores": {
+        "section_completeness_score": 100.0,
+        "role_keyword_alignment_score": 70.0,
+        "quantified_impact_score": 80.0,
+        "action_verb_quality_score": 70.0,
+        "length_and_structure_score": 70.0
+      },
+      "diagnostics": {
+        "word_count": 163,
+        "present_sections": [
+          "Summary / Objective",
+          "Work Experience",
+          "Education",
+          "Technical Skills",
+          "Projects",
+          "Certifications / Achievements"
+        ],
+        "missing_sections": [],
+        "quantified_metrics_found": [
+          "18.5%",
+          "12 TB",
+          "40%",
+          "96.4%"
+        ],
+        "strong_action_verbs_used": [
+          "automated",
+          "built",
+          "deployed",
+          "designed",
+          "engineered"
+        ],
+        "weak_phrases_detected": []
+      },
+      "suggestions": [
+        {
+          "category": "Target Role Keywords (Data Scientist)",
+          "priority": "High",
+          "issue": "Missing high-frequency core keywords for Data Scientist: data visualization, matplotlib.",
+          "recommendation": "If you have hands-on familiarity with data visualization, matplotlib, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework."
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "TC_02_FULL_STACK_WEB_DEV",
+    "persona": "Full Stack Web Developer (React / Node.js / TypeScript)",
+    "predicted_career_role": "Full Stack Developer",
+    "top_3_predicted_roles": [
+      {
+        "role": "Full Stack Developer",
+        "confidence_pct": 59.21
+      },
+      {
+        "role": "Software Engineer",
+        "confidence_pct": 13.52
+      },
+      {
+        "role": "UI/UX Engineer",
+        "confidence_pct": 3.53
+      }
+    ],
+    "predicted_macro_domain": "INFORMATION-TECHNOLOGY",
+    "extracted_skill_count": 39,
+    "extracted_skills_sample": [
+      "javascript",
+      "html",
+      "mongodb",
+      "mysql",
+      "react",
+      "integration",
+      "css",
+      "git",
+      "redis",
+      "api",
+      "docker",
+      "node.js",
+      "postgresql",
+      "rest apis",
+      "software engineer",
+      "agile",
+      "full stack",
+      "github"
+    ],
+    "extracted_skills_by_category": {
+      "Programming & Software Engineering": [
+        "javascript",
+        "html",
+        "mysql",
+        "css",
+        "api",
+        "postgresql",
+        "rest apis",
+        "graphql",
+        "tailwind css",
+        "microservices",
+        "typescript"
+      ],
+      "Cloud, DevOps, DB & QA": [
+        "mongodb",
+        "git",
+        "redis",
+        "docker",
+        "agile",
+        "github",
+        "integration testing",
+        "github actions"
+      ],
+      "Web, Mobile & UI/UX": [
+        "react",
+        "node.js",
+        "full stack",
+        "backend",
+        "next.js",
+        "redux",
+        "tailwind",
+        "express.js"
+      ],
+      "Business, Finance & Domain Skills": [
+        "integration",
+        "software engineer",
+        "web applications",
+        "rest",
+        "kanban",
+        "websockets",
+        "stripe",
+        "cypress",
+        "collaborative",
+        "real-time",
+        "jest",
+        "code coverage"
+      ]
+    },
+    "top_recommended_jobs": [
+      {
+        "job_id": "role_job_018",
+        "job_title": "Full Stack Developer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 99.0,
+        "component_breakdown": {
+          "skill_coverage_pct": 100.0,
+          "semantic_similarity_pct": 100.0,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "agile",
+          "css",
+          "express.js",
+          "full stack",
+          "git",
+          "html",
+          "javascript",
+          "kanban",
+          "mongodb",
+          "mysql",
+          "node.js",
+          "postgresql"
+        ],
+        "missing_skills": [
+          "scrum",
+          "database management"
+        ]
+      },
+      {
+        "job_id": "role_job_001",
+        "job_title": "Software Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 78.2,
+        "component_breakdown": {
+          "skill_coverage_pct": 66.7,
+          "semantic_similarity_pct": 77.2,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "agile",
+          "docker",
+          "git",
+          "javascript",
+          "kanban",
+          "mongodb",
+          "mysql",
+          "software engineer"
+        ],
+        "missing_skills": [
+          "python",
+          "java",
+          "scrum",
+          "c++",
+          "data structures",
+          "spring",
+          "software solutions",
+          "aws"
+        ]
+      },
+      {
+        "job_id": "role_job_006",
+        "job_title": "UI/UX Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 67.3,
+        "component_breakdown": {
+          "skill_coverage_pct": 58.3,
+          "semantic_similarity_pct": 53.4,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "agile",
+          "css",
+          "git",
+          "html",
+          "javascript",
+          "react",
+          "web applications"
+        ],
+        "missing_skills": [
+          "figma",
+          "sketch",
+          "adobe xd",
+          "front-end",
+          "ux design",
+          "ui/ux design",
+          "adobe",
+          "accessibility"
+        ]
+      }
+    ],
+    "skill_gap_analysis": {
+      "target_role": "Full Stack Developer",
+      "role_readiness_percentage": 83.3,
+      "matched_core_skills": [
+        "javascript",
+        "mongodb",
+        "web applications",
+        "node.js",
+        "mysql",
+        "full stack",
+        "css",
+        "react",
+        "agile"
+      ],
+      "matched_secondary_skills": [
+        "kanban",
+        "html",
+        "postgresql",
+        "express.js",
+        "git",
+        "graphql",
+        "api"
+      ],
+      "all_matched_skills": [
+        "javascript",
+        "mongodb",
+        "web applications",
+        "node.js",
+        "mysql",
+        "full stack",
+        "css",
+        "react",
+        "agile",
+        "kanban",
+        "html",
+        "postgresql",
+        "express.js",
+        "git",
+        "graphql",
+        "api"
+      ],
+      "missing_critical_skills": [
+        "scrum"
+      ],
+      "missing_bonus_skills": [
+        "database management",
+        "front-end",
+        "back-end"
+      ],
+      "additional_transferable_skills": [
+        "backend",
+        "code coverage",
+        "collaborative",
+        "cypress",
+        "docker",
+        "github",
+        "github actions",
+        "integration",
+        "integration testing",
+        "jest",
+        "microservices",
+        "next.js",
+        "real-time",
+        "redis",
+        "redux"
+      ],
+      "readiness_level": "Strong Readiness"
+    },
+    "secondary_role_skill_gap_comparison": null,
+    "resume_suggestions": {
+      "overall_resume_quality_score": 75.5,
+      "dimension_scores": {
+        "section_completeness_score": 83.3,
+        "role_keyword_alignment_score": 83.3,
+        "quantified_impact_score": 40.0,
+        "action_verb_quality_score": 98.0,
+        "length_and_structure_score": 70.0
+      },
+      "diagnostics": {
+        "word_count": 157,
+        "present_sections": [
+          "Summary / Objective",
+          "Work Experience",
+          "Education",
+          "Technical Skills",
+          "Projects"
+        ],
+        "missing_sections": [
+          "Certifications / Achievements"
+        ],
+        "quantified_metrics_found": [
+          "35%",
+          "88%"
+        ],
+        "strong_action_verbs_used": [
+          "architected",
+          "automated",
+          "built",
+          "developed",
+          "implemented",
+          "integrated",
+          "launched"
+        ],
+        "weak_phrases_detected": []
+      },
+      "suggestions": [
+        {
+          "category": "Section Completeness",
+          "priority": "Medium",
+          "issue": "Missing or unclear resume sections: Certifications / Achievements.",
+          "recommendation": "Add dedicated Certifications / Achievements section headers so ATS parsers can segment your profile accurately."
+        },
+        {
+          "category": "Impact Quantification",
+          "priority": "High",
+          "issue": "Only 2 measurable metric(s) detected in your resume.",
+          "recommendation": "Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers."
+        },
+        {
+          "category": "Target Role Keywords (Full Stack Developer)",
+          "priority": "High",
+          "issue": "Missing high-frequency core keywords for Full Stack Developer: scrum.",
+          "recommendation": "If you have hands-on familiarity with scrum, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework."
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "TC_03_DEVOPS_CLOUD_ENGINEER",
+    "persona": "Cloud Infrastructure & DevOps Engineer",
+    "predicted_career_role": "DevOps Engineer",
+    "top_3_predicted_roles": [
+      {
+        "role": "DevOps Engineer",
+        "confidence_pct": 75.15
+      },
+      {
+        "role": "Cloud Architect",
+        "confidence_pct": 9.48
+      },
+      {
+        "role": "System Administrator",
+        "confidence_pct": 1.9
+      }
+    ],
+    "predicted_macro_domain": "INFORMATION-TECHNOLOGY",
+    "extracted_skill_count": 33,
+    "extracted_skills_sample": [
+      "python",
+      "linux",
+      "networking",
+      "azure",
+      "aws",
+      "devops",
+      "git",
+      "ansible",
+      "terraform",
+      "docker",
+      "unix",
+      "jenkins",
+      "production",
+      "kubernetes",
+      "scanning",
+      "github",
+      "ci/cd",
+      "bash"
+    ],
+    "extracted_skills_by_category": {
+      "Programming & Software Engineering": [
+        "python",
+        "bash"
+      ],
+      "Web, Mobile & UI/UX": [
+        "linux"
+      ],
+      "Cloud, DevOps, DB & QA": [
+        "networking",
+        "azure",
+        "aws",
+        "devops",
+        "git",
+        "ansible",
+        "terraform",
+        "docker",
+        "unix",
+        "jenkins",
+        "kubernetes",
+        "github",
+        "ci/cd",
+        "github actions",
+        "gitlab ci",
+        "cloudformation",
+        "gcp",
+        "firewall",
+        "gitlab"
+      ],
+      "Business, Finance & Domain Skills": [
+        "production",
+        "scanning",
+        "istio",
+        "prometheus",
+        "elk stack",
+        "helm",
+        "eks",
+        "deployment",
+        "architect",
+        "uptime",
+        "grafana"
+      ]
+    },
+    "top_recommended_jobs": [
+      {
+        "job_id": "role_job_011",
+        "job_title": "DevOps Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 99.0,
+        "component_breakdown": {
+          "skill_coverage_pct": 100.0,
+          "semantic_similarity_pct": 100.0,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "ansible",
+          "aws",
+          "azure",
+          "bash",
+          "ci/cd",
+          "devops",
+          "docker",
+          "gitlab",
+          "gitlab ci",
+          "grafana",
+          "jenkins",
+          "kubernetes"
+        ],
+        "missing_skills": [
+          "containerization"
+        ]
+      },
+      {
+        "job_id": "role_job_014",
+        "job_title": "Cloud Architect",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 96.2,
+        "component_breakdown": {
+          "skill_coverage_pct": 91.7,
+          "semantic_similarity_pct": 100.0,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "architect",
+          "aws",
+          "azure",
+          "ci/cd",
+          "devops",
+          "docker",
+          "gcp",
+          "jenkins",
+          "kubernetes",
+          "python",
+          "terraform"
+        ],
+        "missing_skills": [
+          "cloud infrastructure",
+          "cloud security",
+          "iam",
+          "containerization",
+          "java"
+        ]
+      },
+      {
+        "job_id": "role_job_021",
+        "job_title": "Cloud Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 74.8,
+        "component_breakdown": {
+          "skill_coverage_pct": 66.7,
+          "semantic_similarity_pct": 65.9,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "architect",
+          "aws",
+          "azure",
+          "bash",
+          "cloudformation",
+          "devops",
+          "networking",
+          "python"
+        ],
+        "missing_skills": [
+          "migration",
+          "cloud migration",
+          "lambda",
+          "serverless",
+          "cloud infrastructure",
+          "powershell",
+          "aws lambda",
+          "scripting"
+        ]
+      }
+    ],
+    "skill_gap_analysis": {
+      "target_role": "DevOps Engineer",
+      "role_readiness_percentage": 83.3,
+      "matched_core_skills": [
+        "aws",
+        "devops",
+        "python",
+        "azure",
+        "docker",
+        "kubernetes",
+        "ci/cd",
+        "ansible",
+        "jenkins",
+        "bash"
+      ],
+      "matched_secondary_skills": [
+        "prometheus",
+        "grafana",
+        "gitlab",
+        "gitlab ci",
+        "terraform"
+      ],
+      "all_matched_skills": [
+        "aws",
+        "devops",
+        "python",
+        "azure",
+        "docker",
+        "kubernetes",
+        "ci/cd",
+        "ansible",
+        "jenkins",
+        "bash",
+        "prometheus",
+        "grafana",
+        "gitlab",
+        "gitlab ci",
+        "terraform"
+      ],
+      "missing_critical_skills": [],
+      "missing_bonus_skills": [
+        "containerization",
+        "infrastructure as code",
+        "cloud platforms",
+        "new relic",
+        "logging"
+      ],
+      "additional_transferable_skills": [
+        "architect",
+        "cloudformation",
+        "deployment",
+        "eks",
+        "elk stack",
+        "firewall",
+        "gcp",
+        "git",
+        "github",
+        "github actions",
+        "helm",
+        "istio",
+        "linux",
+        "networking",
+        "production"
+      ],
+      "readiness_level": "Strong Readiness"
+    },
+    "secondary_role_skill_gap_comparison": null,
+    "resume_suggestions": {
+      "overall_resume_quality_score": 67.1,
+      "dimension_scores": {
+        "section_completeness_score": 83.3,
+        "role_keyword_alignment_score": 83.3,
+        "quantified_impact_score": 40.0,
+        "action_verb_quality_score": 42.0,
+        "length_and_structure_score": 70.0
+      },
+      "diagnostics": {
+        "word_count": 151,
+        "present_sections": [
+          "Summary / Objective",
+          "Work Experience",
+          "Education",
+          "Technical Skills",
+          "Certifications / Achievements"
+        ],
+        "missing_sections": [
+          "Projects"
+        ],
+        "quantified_metrics_found": [
+          "99.98%",
+          "2 hours"
+        ],
+        "strong_action_verbs_used": [
+          "automated",
+          "implemented",
+          "managed"
+        ],
+        "weak_phrases_detected": []
+      },
+      "suggestions": [
+        {
+          "category": "Section Completeness",
+          "priority": "Medium",
+          "issue": "Missing or unclear resume sections: Projects.",
+          "recommendation": "Add dedicated Projects section headers so ATS parsers can segment your profile accurately."
+        },
+        {
+          "category": "Impact Quantification",
+          "priority": "High",
+          "issue": "Only 2 measurable metric(s) detected in your resume.",
+          "recommendation": "Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers."
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "TC_04_FINANCIAL_ANALYST",
+    "persona": "Senior Corporate Financial Analyst & Accountant",
+    "predicted_career_role": "Data Analyst",
+    "top_3_predicted_roles": [
+      {
+        "role": "Data Analyst",
+        "confidence_pct": 18.85
+      },
+      {
+        "role": "Business Analyst",
+        "confidence_pct": 6.13
+      },
+      {
+        "role": "Project Manager",
+        "confidence_pct": 5.72
+      }
+    ],
+    "predicted_macro_domain": "FINANCE",
+    "extracted_skill_count": 40,
+    "extracted_skills_sample": [
+      "excel",
+      "power bi",
+      "tax",
+      "accounts payable",
+      "financial statements",
+      "sap",
+      "budget",
+      "financial reporting",
+      "quickbooks",
+      "accounts receivable",
+      "general ledger",
+      "reconciliation",
+      "manufacturing",
+      "financial management",
+      "audit",
+      "financial modeling",
+      "ledger",
+      "cpa"
+    ],
+    "extracted_skills_by_category": {
+      "Business, Finance & Domain Skills": [
+        "excel",
+        "tax",
+        "accounts payable",
+        "financial statements",
+        "sap",
+        "budget",
+        "financial reporting",
+        "accounts receivable",
+        "general ledger",
+        "reconciliation",
+        "manufacturing",
+        "financial management",
+        "audit",
+        "financial modeling",
+        "ledger",
+        "cpa",
+        "cash flow",
+        "dashboards",
+        "variance analysis",
+        "business administration",
+        "balance",
+        "budget preparation",
+        "risk assessment",
+        "balance sheets",
+        "cash flow management",
+        "rolling",
+        "mba",
+        "bi",
+        "dcf",
+        "cash",
+        "forecasts",
+        "cost savings",
+        "financial models",
+        "financial analyst",
+        "audit schedules",
+        "corporate budgeting"
+      ],
+      "Programming & Software Engineering": [
+        "power bi",
+        "general ledger reconciliation",
+        "ledger reconciliation"
+      ],
+      "Web, Mobile & UI/UX": [
+        "quickbooks"
+      ]
+    },
+    "top_recommended_jobs": [
+      {
+        "job_id": "3889437728",
+        "job_title": "Finance Specialist - 1771249",
+        "category": "FINANCE",
+        "years_required": 3.0,
+        "education_requirement": "Bachelor's Degree",
+        "match_score_percentage": 61.5,
+        "component_breakdown": {
+          "skill_coverage_pct": 57.1,
+          "semantic_similarity_pct": 35.9,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "accounts payable",
+          "accounts receivable",
+          "excel",
+          "financial reporting"
+        ],
+        "missing_skills": [
+          "data analysis",
+          "billing",
+          "tabs3"
+        ]
+      },
+      {
+        "job_id": "3886203882",
+        "job_title": "Finance Specialist",
+        "category": "FINANCE",
+        "years_required": 0.0,
+        "education_requirement": "Bachelor's Degree, Associate Degree / Certification",
+        "match_score_percentage": 58.0,
+        "component_breakdown": {
+          "skill_coverage_pct": 41.7,
+          "semantic_similarity_pct": 47.4,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "accounts payable",
+          "accounts receivable",
+          "excel",
+          "financial modeling",
+          "financial reporting"
+        ],
+        "missing_skills": [
+          "financial analysis",
+          "accounting principles",
+          "tax regulations",
+          "attention to detail",
+          "independence",
+          "financial analysis software",
+          "cpa certification"
+        ]
+      },
+      {
+        "job_id": "3901960753",
+        "job_title": "Finance Manager",
+        "category": "FINANCE",
+        "years_required": 14.0,
+        "education_requirement": "Bachelor's Degree",
+        "match_score_percentage": 57.7,
+        "component_breakdown": {
+          "skill_coverage_pct": 50.0,
+          "semantic_similarity_pct": 47.4,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 42.9
+        },
+        "matched_skills": [
+          "accounts payable",
+          "accounts receivable",
+          "cpa",
+          "excel",
+          "financial modeling",
+          "financial reporting"
+        ],
+        "missing_skills": [
+          "accounting",
+          "financial analysis",
+          "cash management",
+          "tax management",
+          "risk management",
+          "financial compliance",
+          "investment analysis",
+          "gaap"
+        ]
+      }
+    ],
+    "skill_gap_analysis": {
+      "target_role": "Business Analyst",
+      "role_readiness_percentage": 23.3,
+      "matched_core_skills": [
+        "business administration",
+        "power bi",
+        "excel"
+      ],
+      "matched_secondary_skills": [
+        "bi"
+      ],
+      "all_matched_skills": [
+        "business administration",
+        "power bi",
+        "excel",
+        "bi"
+      ],
+      "missing_critical_skills": [
+        "business analyst",
+        "tableau",
+        "sql",
+        "business analysis",
+        "process improvements",
+        "data visualization",
+        "process improvement"
+      ],
+      "missing_bonus_skills": [
+        "data analyst",
+        "project management",
+        "business requirements",
+        "business intelligence",
+        "stakeholder management",
+        "requirement",
+        "requirement gathering",
+        "powerpoint",
+        "agile"
+      ],
+      "additional_transferable_skills": [
+        "accounts payable",
+        "accounts receivable",
+        "audit",
+        "audit schedules",
+        "balance",
+        "balance sheets",
+        "budget",
+        "budget preparation",
+        "cash",
+        "cash flow",
+        "cash flow management",
+        "corporate budgeting",
+        "cost savings",
+        "cpa",
+        "dashboards"
+      ],
+      "readiness_level": "Developing / High Skill Gap"
+    },
+    "secondary_role_skill_gap_comparison": null,
+    "resume_suggestions": {
+      "overall_resume_quality_score": 46.9,
+      "dimension_scores": {
+        "section_completeness_score": 66.7,
+        "role_keyword_alignment_score": 23.3,
+        "quantified_impact_score": 60.0,
+        "action_verb_quality_score": 28.0,
+        "length_and_structure_score": 70.0
+      },
+      "diagnostics": {
+        "word_count": 161,
+        "present_sections": [
+          "Summary / Objective",
+          "Work Experience",
+          "Education",
+          "Technical Skills"
+        ],
+        "missing_sections": [
+          "Projects",
+          "Certifications / Achievements"
+        ],
+        "quantified_metrics_found": [
+          "$140",
+          "3 days",
+          "$1.8"
+        ],
+        "strong_action_verbs_used": [
+          "automated",
+          "built"
+        ],
+        "weak_phrases_detected": []
+      },
+      "suggestions": [
+        {
+          "category": "Section Completeness",
+          "priority": "Medium",
+          "issue": "Missing or unclear resume sections: Projects, Certifications / Achievements.",
+          "recommendation": "Add dedicated Projects, Certifications / Achievements section headers so ATS parsers can segment your profile accurately."
+        },
+        {
+          "category": "Target Role Keywords (Business Analyst)",
+          "priority": "High",
+          "issue": "Missing high-frequency core keywords for Business Analyst: business analyst, tableau, sql, business analysis, process improvements, data visualization.",
+          "recommendation": "If you have hands-on familiarity with business analyst, tableau, sql, business analysis, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework."
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "TC_05_CYBERSECURITY_ANALYST",
+    "persona": "Cybersecurity & SOC Incident Response Analyst",
+    "predicted_career_role": "Cybersecurity Analyst",
+    "top_3_predicted_roles": [
+      {
+        "role": "Cybersecurity Analyst",
+        "confidence_pct": 89.24
+      },
+      {
+        "role": "System Administrator",
+        "confidence_pct": 2.36
+      },
+      {
+        "role": "Game Developer",
+        "confidence_pct": 0.48
+      }
+    ],
+    "predicted_macro_domain": "INFORMATION-TECHNOLOGY",
+    "extracted_skill_count": 34,
+    "extracted_skills_sample": [
+      "python",
+      "linux",
+      "microsoft access",
+      "active directory",
+      "risk assessment",
+      "network security",
+      "bash",
+      "cybersecurity",
+      "information security",
+      "nmap",
+      "vulnerability assessment",
+      "edr",
+      "ceh",
+      "metasploit",
+      "burp suite",
+      "wireshark",
+      "encryption",
+      "firewall"
+    ],
+    "extracted_skills_by_category": {
+      "Programming & Software Engineering": [
+        "python",
+        "bash"
+      ],
+      "Web, Mobile & UI/UX": [
+        "linux",
+        "burp suite"
+      ],
+      "Business, Finance & Domain Skills": [
+        "microsoft access",
+        "risk assessment",
+        "nmap",
+        "vulnerability assessment",
+        "edr",
+        "ceh",
+        "metasploit",
+        "wireshark",
+        "encryption",
+        "splunk",
+        "incident response",
+        "vulnerability",
+        "siem",
+        "information assurance",
+        "nessus",
+        "vulnerability assessments",
+        "iso 27001",
+        "endpoint detection and response",
+        "access controls",
+        "ids/ips",
+        "qradar"
+      ],
+      "Cloud, DevOps, DB & QA": [
+        "active directory",
+        "network security",
+        "cybersecurity",
+        "information security",
+        "firewall",
+        "penetration testing",
+        "comptia security+",
+        "network protocols",
+        "security+"
+      ]
+    },
+    "top_recommended_jobs": [
+      {
+        "job_id": "role_job_020",
+        "job_title": "Cybersecurity Analyst",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 99.0,
+        "component_breakdown": {
+          "skill_coverage_pct": 100.0,
+          "semantic_similarity_pct": 100.0,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "comptia security+",
+          "cybersecurity",
+          "encryption",
+          "incident response",
+          "network security",
+          "penetration testing",
+          "python",
+          "risk assessment",
+          "siem",
+          "splunk",
+          "vulnerability",
+          "vulnerability assessments"
+        ],
+        "missing_skills": [
+          "cissp",
+          "information systems",
+          "firewalls",
+          "security policies"
+        ]
+      },
+      {
+        "job_id": "3904424969",
+        "job_title": "Threat Hunting Analyst /Information Technology Specialist 3 (Information Security), ref 5774M-10BR",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 15.0,
+        "education_requirement": "Master's Degree, Bachelor's Degree",
+        "match_score_percentage": 56.9,
+        "component_breakdown": {
+          "skill_coverage_pct": 41.7,
+          "semantic_similarity_pct": 60.9,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 26.7
+        },
+        "matched_skills": [
+          "endpoint detection and response",
+          "ids/ips",
+          "incident response",
+          "information assurance",
+          "network security"
+        ],
+        "missing_skills": [
+          "cyber security",
+          "information technology",
+          "data analysis",
+          "identity and access management",
+          "software development security",
+          "critical thinking",
+          "independence",
+          "log analysis"
+        ]
+      },
+      {
+        "job_id": "3905290997",
+        "job_title": "Tier 1 JSOC Analyst/Information Technology Specialist 3 (Information Security), ref 5774-Tier 1",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 15.0,
+        "education_requirement": "Bachelor's Degree",
+        "match_score_percentage": 53.4,
+        "component_breakdown": {
+          "skill_coverage_pct": 33.3,
+          "semantic_similarity_pct": 61.7,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 26.7
+        },
+        "matched_skills": [
+          "incident response",
+          "information assurance",
+          "network security",
+          "penetration testing"
+        ],
+        "missing_skills": [
+          "cyber security",
+          "information technology",
+          "computer programming",
+          "system administration",
+          "operating systems",
+          "critical thinking",
+          "log analysis",
+          "siem technologies"
+        ]
+      }
+    ],
+    "skill_gap_analysis": {
+      "target_role": "Cybersecurity Analyst",
+      "role_readiness_percentage": 66.7,
+      "matched_core_skills": [
+        "cybersecurity",
+        "comptia security+",
+        "incident response",
+        "penetration testing",
+        "vulnerability",
+        "network security",
+        "siem",
+        "risk assessment"
+      ],
+      "matched_secondary_skills": [
+        "encryption",
+        "vulnerability assessments",
+        "python",
+        "splunk"
+      ],
+      "all_matched_skills": [
+        "cybersecurity",
+        "comptia security+",
+        "incident response",
+        "penetration testing",
+        "vulnerability",
+        "network security",
+        "siem",
+        "risk assessment",
+        "encryption",
+        "vulnerability assessments",
+        "python",
+        "splunk"
+      ],
+      "missing_critical_skills": [
+        "cissp",
+        "information systems"
+      ],
+      "missing_bonus_skills": [
+        "firewalls",
+        "security policies",
+        "azure",
+        "aws",
+        "mitigation",
+        "cloud security"
+      ],
+      "additional_transferable_skills": [
+        "access controls",
+        "active directory",
+        "bash",
+        "burp suite",
+        "ceh",
+        "edr",
+        "endpoint detection and response",
+        "firewall",
+        "ids/ips",
+        "information assurance",
+        "information security",
+        "iso 27001",
+        "linux",
+        "metasploit",
+        "microsoft access"
+      ],
+      "readiness_level": "Moderate Readiness"
+    },
+    "secondary_role_skill_gap_comparison": null,
+    "resume_suggestions": {
+      "overall_resume_quality_score": 58.8,
+      "dimension_scores": {
+        "section_completeness_score": 83.3,
+        "role_keyword_alignment_score": 66.7,
+        "quantified_impact_score": 40.0,
+        "action_verb_quality_score": 20.0,
+        "length_and_structure_score": 70.0
+      },
+      "diagnostics": {
+        "word_count": 156,
+        "present_sections": [
+          "Summary / Objective",
+          "Work Experience",
+          "Education",
+          "Technical Skills",
+          "Certifications / Achievements"
+        ],
+        "missing_sections": [
+          "Projects"
+        ],
+        "quantified_metrics_found": [
+          "500 endpoints",
+          "98%"
+        ],
+        "strong_action_verbs_used": [],
+        "weak_phrases_detected": []
+      },
+      "suggestions": [
+        {
+          "category": "Section Completeness",
+          "priority": "Medium",
+          "issue": "Missing or unclear resume sections: Projects.",
+          "recommendation": "Add dedicated Projects section headers so ATS parsers can segment your profile accurately."
+        },
+        {
+          "category": "Impact Quantification",
+          "priority": "High",
+          "issue": "Only 2 measurable metric(s) detected in your resume.",
+          "recommendation": "Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers."
+        },
+        {
+          "category": "Target Role Keywords (Cybersecurity Analyst)",
+          "priority": "High",
+          "issue": "Missing high-frequency core keywords for Cybersecurity Analyst: cissp, information systems.",
+          "recommendation": "If you have hands-on familiarity with cissp, information systems, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework."
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "TC_06_HR_SPECIALIST",
+    "persona": "Human Resources & Talent Acquisition Specialist",
+    "predicted_career_role": "Human Resources Specialist",
+    "top_3_predicted_roles": [
+      {
+        "role": "Human Resources Specialist",
+        "confidence_pct": 79.7
+      },
+      {
+        "role": "Product Manager",
+        "confidence_pct": 1.31
+      },
+      {
+        "role": "Project Manager",
+        "confidence_pct": 1.13
+      }
+    ],
+    "predicted_macro_domain": "INFORMATION-TECHNOLOGY",
+    "extracted_skill_count": 27,
+    "extracted_skills_sample": [
+      "microsoft office",
+      "human resource management",
+      "employee relations",
+      "performance management",
+      "coordination",
+      "talent acquisition",
+      "benefits administration",
+      "hr",
+      "hiring",
+      "human resources",
+      "talent management",
+      "law",
+      "employee engagement",
+      "engagement",
+      "human resource",
+      "workshops",
+      "workday",
+      "resource management"
+    ],
+    "extracted_skills_by_category": {
+      "Business, Finance & Domain Skills": [
+        "microsoft office",
+        "human resource management",
+        "employee relations",
+        "performance management",
+        "coordination",
+        "benefits administration",
+        "hr",
+        "hiring",
+        "human resources",
+        "talent management",
+        "law",
+        "employee engagement",
+        "engagement",
+        "human resource",
+        "workshops",
+        "workday",
+        "resource management",
+        "employee onboarding",
+        "microsoft",
+        "staff",
+        "performance appraisal",
+        "employee engagement programs",
+        "employment"
+      ],
+      "Web, Mobile & UI/UX": [
+        "talent acquisition",
+        "full-cycle recruiting"
+      ],
+      "Programming & Software Engineering": [
+        "hr policies",
+        "labor law"
+      ]
+    },
+    "top_recommended_jobs": [
+      {
+        "job_id": "role_job_009",
+        "job_title": "Human Resources Specialist",
+        "category": "HR",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 84.2,
+        "component_breakdown": {
+          "skill_coverage_pct": 83.3,
+          "semantic_similarity_pct": 72.3,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "benefits administration",
+          "employee engagement",
+          "employee relations",
+          "hr",
+          "human resource",
+          "human resource management",
+          "human resources",
+          "performance management",
+          "resource management",
+          "workday"
+        ],
+        "missing_skills": [
+          "shrm-cp",
+          "hr software",
+          "training and development",
+          "retention",
+          "bamboohr",
+          "training programs"
+        ]
+      },
+      {
+        "job_id": "3903855227",
+        "job_title": "Human Resources Specialist",
+        "category": "HR",
+        "years_required": 3.0,
+        "education_requirement": "Bachelor's Degree",
+        "match_score_percentage": 47.8,
+        "component_breakdown": {
+          "skill_coverage_pct": 20.0,
+          "semantic_similarity_pct": 46.1,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "employee relations",
+          "performance management"
+        ],
+        "missing_skills": [
+          "hr principles",
+          "recruitment",
+          "onboarding",
+          "compliance",
+          "adaptability",
+          "google suite",
+          "hris platforms",
+          "creativity"
+        ]
+      },
+      {
+        "job_id": "3901167325",
+        "job_title": "Human Resources Specialist",
+        "category": "HR",
+        "years_required": 7.0,
+        "education_requirement": "Master's Degree, Bachelor's Degree, Associate Degree / Certification",
+        "match_score_percentage": 42.6,
+        "component_breakdown": {
+          "skill_coverage_pct": 18.2,
+          "semantic_similarity_pct": 36.5,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 78.6
+        },
+        "matched_skills": [
+          "benefits administration",
+          "employee relations"
+        ],
+        "missing_skills": [
+          "recruitment",
+          "hr policies and procedures",
+          "conflict resolution",
+          "advisory skills",
+          "strategic thinking",
+          "hr strategies",
+          "compensation management",
+          "ms office suite"
+        ]
+      }
+    ],
+    "skill_gap_analysis": {
+      "target_role": "Human Resources Specialist",
+      "role_readiness_percentage": 60.0,
+      "matched_core_skills": [
+        "human resources",
+        "hr",
+        "employee engagement",
+        "human resource management",
+        "resource management",
+        "human resource",
+        "employee relations",
+        "workday"
+      ],
+      "matched_secondary_skills": [
+        "performance management",
+        "benefits administration"
+      ],
+      "all_matched_skills": [
+        "human resources",
+        "hr",
+        "employee engagement",
+        "human resource management",
+        "resource management",
+        "human resource",
+        "employee relations",
+        "workday",
+        "performance management",
+        "benefits administration"
+      ],
+      "missing_critical_skills": [
+        "shrm-cp",
+        "hr software"
+      ],
+      "missing_bonus_skills": [
+        "training and development",
+        "retention",
+        "bamboohr",
+        "training programs",
+        "hris",
+        "hr certification",
+        "adp",
+        "employee satisfaction"
+      ],
+      "additional_transferable_skills": [
+        "coordination",
+        "employee engagement programs",
+        "employee onboarding",
+        "employment",
+        "engagement",
+        "full-cycle recruiting",
+        "hiring",
+        "hr policies",
+        "labor law",
+        "law",
+        "microsoft",
+        "microsoft office",
+        "performance appraisal",
+        "staff",
+        "talent acquisition"
+      ],
+      "readiness_level": "Moderate Readiness"
+    },
+    "secondary_role_skill_gap_comparison": null,
+    "resume_suggestions": {
+      "overall_resume_quality_score": 48.7,
+      "dimension_scores": {
+        "section_completeness_score": 66.7,
+        "role_keyword_alignment_score": 60.0,
+        "quantified_impact_score": 20.0,
+        "action_verb_quality_score": 20.0,
+        "length_and_structure_score": 70.0
+      },
+      "diagnostics": {
+        "word_count": 123,
+        "present_sections": [
+          "Summary / Objective",
+          "Work Experience",
+          "Education",
+          "Technical Skills"
+        ],
+        "missing_sections": [
+          "Projects",
+          "Certifications / Achievements"
+        ],
+        "quantified_metrics_found": [
+          "28%"
+        ],
+        "strong_action_verbs_used": [
+          "managed"
+        ],
+        "weak_phrases_detected": []
+      },
+      "suggestions": [
+        {
+          "category": "Section Completeness",
+          "priority": "Medium",
+          "issue": "Missing or unclear resume sections: Projects, Certifications / Achievements.",
+          "recommendation": "Add dedicated Projects, Certifications / Achievements section headers so ATS parsers can segment your profile accurately."
+        },
+        {
+          "category": "Impact Quantification",
+          "priority": "High",
+          "issue": "Only 1 measurable metric(s) detected in your resume.",
+          "recommendation": "Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers."
+        },
+        {
+          "category": "Target Role Keywords (Human Resources Specialist)",
+          "priority": "High",
+          "issue": "Missing high-frequency core keywords for Human Resources Specialist: shrm-cp, hr software.",
+          "recommendation": "If you have hands-on familiarity with shrm-cp, hr software, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework."
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "TC_07_WEAK_FRESHER_RESUME",
+    "persona": "Entry-Level Graduate with Few Skills, Passive Phrasing & Missing Sections",
+    "predicted_career_role": "Data Analyst",
+    "top_3_predicted_roles": [
+      {
+        "role": "Data Analyst",
+        "confidence_pct": 8.52
+      },
+      {
+        "role": "Software Engineer",
+        "confidence_pct": 7.59
+      },
+      {
+        "role": "UI/UX Engineer",
+        "confidence_pct": 6.02
+      }
+    ],
+    "predicted_macro_domain": "INFORMATION-TECHNOLOGY",
+    "extracted_skill_count": 9,
+    "extracted_skills_sample": [
+      "excel",
+      "customer service",
+      "microsoft word",
+      "data entry",
+      "html",
+      "filing",
+      "css",
+      "computer applications",
+      "microsoft"
+    ],
+    "extracted_skills_by_category": {
+      "Business, Finance & Domain Skills": [
+        "excel",
+        "microsoft word",
+        "data entry",
+        "filing",
+        "microsoft"
+      ],
+      "Programming & Software Engineering": [
+        "customer service",
+        "html",
+        "css",
+        "computer applications"
+      ]
+    },
+    "top_recommended_jobs": [
+      {
+        "job_id": "3904992462",
+        "job_title": "Information Technology Application Manager",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 0.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 41.3,
+        "component_breakdown": {
+          "skill_coverage_pct": 16.7,
+          "semantic_similarity_pct": 29.4,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "css",
+          "html"
+        ],
+        "missing_skills": [
+          "sql",
+          "sql server",
+          "agile",
+          "erp",
+          "team management",
+          "coaching",
+          "delegation",
+          "motivation"
+        ]
+      },
+      {
+        "job_id": "role_job_018",
+        "job_title": "Full Stack Developer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 35.5,
+        "component_breakdown": {
+          "skill_coverage_pct": 16.7,
+          "semantic_similarity_pct": 28.6,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 20.0
+        },
+        "matched_skills": [
+          "css",
+          "html"
+        ],
+        "missing_skills": [
+          "javascript",
+          "mongodb",
+          "web applications",
+          "node.js",
+          "mysql",
+          "full stack",
+          "react",
+          "agile"
+        ]
+      },
+      {
+        "job_id": "role_job_006",
+        "job_title": "UI/UX Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 34.7,
+        "component_breakdown": {
+          "skill_coverage_pct": 16.7,
+          "semantic_similarity_pct": 26.0,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 20.0
+        },
+        "matched_skills": [
+          "css",
+          "html"
+        ],
+        "missing_skills": [
+          "javascript",
+          "react",
+          "git",
+          "figma",
+          "sketch",
+          "web applications",
+          "adobe xd",
+          "front-end"
+        ]
+      }
+    ],
+    "skill_gap_analysis": {
+      "target_role": "Software Engineer",
+      "role_readiness_percentage": 0.0,
+      "matched_core_skills": [],
+      "matched_secondary_skills": [],
+      "all_matched_skills": [],
+      "missing_critical_skills": [
+        "python",
+        "java",
+        "git",
+        "agile",
+        "scrum",
+        "software engineer",
+        "c++",
+        "kanban",
+        "mysql",
+        "data structures"
+      ],
+      "missing_bonus_skills": [
+        "mongodb",
+        "spring",
+        "docker",
+        "javascript",
+        "software solutions",
+        "aws",
+        "jenkins",
+        "devops",
+        "react",
+        "postgresql"
+      ],
+      "additional_transferable_skills": [
+        "computer applications",
+        "css",
+        "customer service",
+        "data entry",
+        "excel",
+        "filing",
+        "html",
+        "microsoft",
+        "microsoft word"
+      ],
+      "readiness_level": "Developing / High Skill Gap"
+    },
+    "secondary_role_skill_gap_comparison": null,
+    "resume_suggestions": {
+      "overall_resume_quality_score": 24.4,
+      "dimension_scores": {
+        "section_completeness_score": 66.7,
+        "role_keyword_alignment_score": 0.0,
+        "quantified_impact_score": 0.0,
+        "action_verb_quality_score": 20.0,
+        "length_and_structure_score": 46.8
+      },
+      "diagnostics": {
+        "word_count": 78,
+        "present_sections": [
+          "Summary / Objective",
+          "Work Experience",
+          "Education",
+          "Technical Skills"
+        ],
+        "missing_sections": [
+          "Projects",
+          "Certifications / Achievements"
+        ],
+        "quantified_metrics_found": [],
+        "strong_action_verbs_used": [],
+        "weak_phrases_detected": [
+          "Responsible for",
+          "Worked on",
+          "helped with",
+          "Assisted in",
+          "Duties included"
+        ]
+      },
+      "suggestions": [
+        {
+          "category": "Section Completeness",
+          "priority": "Medium",
+          "issue": "Missing or unclear resume sections: Projects, Certifications / Achievements.",
+          "recommendation": "Add dedicated Projects, Certifications / Achievements section headers so ATS parsers can segment your profile accurately."
+        },
+        {
+          "category": "Impact Quantification",
+          "priority": "High",
+          "issue": "Only 0 measurable metric(s) detected in your resume.",
+          "recommendation": "Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers."
+        },
+        {
+          "category": "Action Verb Strength",
+          "priority": "Medium",
+          "issue": "Passive phrasing detected: 'Responsible for'.",
+          "recommendation": "Replace passive 'Responsible for...' with direct action verbs such as 'Engineered', 'Led', 'Managed', or 'Executed'."
+        },
+        {
+          "category": "Action Verb Strength",
+          "priority": "Medium",
+          "issue": "Passive phrasing detected: 'Worked on'.",
+          "recommendation": "Replace generic 'Worked on...' with specific ownership verbs such as 'Developed', 'Built', 'Implemented', or 'Architected'."
+        },
+        {
+          "category": "Action Verb Strength",
+          "priority": "Medium",
+          "issue": "Passive phrasing detected: 'helped with'.",
+          "recommendation": "Replace 'Helped with...' by stating your exact technical contribution (e.g., 'Collaborated to deliver', 'Co-developed')."
+        },
+        {
+          "category": "Action Verb Strength",
+          "priority": "Medium",
+          "issue": "Passive phrasing detected: 'Assisted in'.",
+          "recommendation": "Strengthen 'Assisted in...' by specifying the subsystem or task you owned directly."
+        },
+        {
+          "category": "Action Verb Strength",
+          "priority": "Medium",
+          "issue": "Passive phrasing detected: 'Duties included'.",
+          "recommendation": "Replace 'Duties included...' with outcome-focused bullet points starting with strong past-tense action verbs."
+        },
+        {
+          "category": "Target Role Keywords (Software Engineer)",
+          "priority": "High",
+          "issue": "Missing high-frequency core keywords for Software Engineer: python, java, git, agile, scrum, software engineer.",
+          "recommendation": "If you have hands-on familiarity with python, java, git, agile, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework."
+        },
+        {
+          "category": "Content Depth & Readability",
+          "priority": "High",
+          "issue": "Resume text is very brief (78 words).",
+          "recommendation": "Expand your Experience and Projects sections with 3-4 concise bullet points per entry detailing the problem solved, tools used, and actual outcome."
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "TC_08_CAREER_SWITCHER_TARGET_COMPARISON",
+    "persona": "Python Backend & SQL Developer Comparing Data Engineer vs. HR Target Roles",
+    "predicted_career_role": "Data Engineer",
+    "top_3_predicted_roles": [
+      {
+        "role": "Data Engineer",
+        "confidence_pct": 13.11
+      },
+      {
+        "role": "Software Engineer",
+        "confidence_pct": 11.67
+      },
+      {
+        "role": "Data Analyst",
+        "confidence_pct": 7.32
+      }
+    ],
+    "predicted_macro_domain": "INFORMATION-TECHNOLOGY",
+    "extracted_skill_count": 21,
+    "extracted_skills_sample": [
+      "python",
+      "data analysis",
+      "sql",
+      "linux",
+      "mongodb",
+      "mysql",
+      "git",
+      "pandas",
+      "docker",
+      "flask",
+      "postgresql",
+      "rest apis",
+      "etl",
+      "backend",
+      "scripts",
+      "bash",
+      "rest",
+      "fastapi"
+    ],
+    "extracted_skills_by_category": {
+      "Programming & Software Engineering": [
+        "python",
+        "sql",
+        "mysql",
+        "postgresql",
+        "rest apis",
+        "bash",
+        "fastapi"
+      ],
+      "Data Science, AI & Analytics": [
+        "data analysis",
+        "pandas",
+        "etl"
+      ],
+      "Web, Mobile & UI/UX": [
+        "linux",
+        "flask",
+        "backend"
+      ],
+      "Cloud, DevOps, DB & QA": [
+        "mongodb",
+        "git",
+        "docker"
+      ],
+      "Business, Finance & Domain Skills": [
+        "scripts",
+        "rest",
+        "indexing",
+        "processing",
+        "data ingestion"
+      ]
+    },
+    "top_recommended_jobs": [
+      {
+        "job_id": "role_job_001",
+        "job_title": "Software Engineer",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 61.8,
+        "component_breakdown": {
+          "skill_coverage_pct": 41.7,
+          "semantic_similarity_pct": 60.0,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "docker",
+          "git",
+          "mongodb",
+          "mysql",
+          "python"
+        ],
+        "missing_skills": [
+          "java",
+          "agile",
+          "scrum",
+          "software engineer",
+          "c++",
+          "kanban",
+          "data structures",
+          "spring"
+        ]
+      },
+      {
+        "job_id": "3904956273",
+        "job_title": "Staff Data Engineer - People & Finance Tech (Remote)",
+        "category": "FINANCE",
+        "years_required": 6.0,
+        "education_requirement": "Bachelor's Degree",
+        "match_score_percentage": 59.8,
+        "component_breakdown": {
+          "skill_coverage_pct": 58.3,
+          "semantic_similarity_pct": 42.1,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 41.7
+        },
+        "matched_skills": [
+          "docker",
+          "etl",
+          "git",
+          "postgresql",
+          "python",
+          "rest",
+          "sql"
+        ],
+        "missing_skills": [
+          "continuous improvement",
+          "elt",
+          "nosql",
+          "spark",
+          "scala",
+          "java",
+          "c#",
+          "kubernetes"
+        ]
+      },
+      {
+        "job_id": "role_job_019",
+        "job_title": "Database Administrator",
+        "category": "INFORMATION-TECHNOLOGY",
+        "years_required": 2.0,
+        "education_requirement": "Bachelor's Degree or Equivalent Experience",
+        "match_score_percentage": 57.8,
+        "component_breakdown": {
+          "skill_coverage_pct": 41.7,
+          "semantic_similarity_pct": 46.8,
+          "category_alignment_pct": 100.0,
+          "experience_alignment_pct": 100.0
+        },
+        "matched_skills": [
+          "indexing",
+          "mongodb",
+          "mysql",
+          "python",
+          "sql"
+        ],
+        "missing_skills": [
+          "oracle",
+          "backup",
+          "backup and recovery",
+          "sql server",
+          "performance tuning",
+          "nosql",
+          "database management",
+          "encryption"
+        ]
+      }
+    ],
+    "skill_gap_analysis": {
+      "target_role": "Data Engineer",
+      "role_readiness_percentage": 16.7,
+      "matched_core_skills": [
+        "etl",
+        "python"
+      ],
+      "matched_secondary_skills": [
+        "sql"
+      ],
+      "all_matched_skills": [
+        "etl",
+        "python",
+        "sql"
+      ],
+      "missing_critical_skills": [
+        "spark",
+        "aws",
+        "warehousing",
+        "data warehousing",
+        "hadoop",
+        "big data",
+        "apache",
+        "azure"
+      ],
+      "missing_bonus_skills": [
+        "data engineer",
+        "redshift",
+        "data pipelines",
+        "data quality",
+        "data processing",
+        "java",
+        "data pipeline",
+        "airflow",
+        "apache spark"
+      ],
+      "additional_transferable_skills": [
+        "backend",
+        "bash",
+        "data analysis",
+        "data ingestion",
+        "docker",
+        "fastapi",
+        "flask",
+        "git",
+        "indexing",
+        "linux",
+        "mongodb",
+        "mysql",
+        "pandas",
+        "postgresql",
+        "processing"
+      ],
+      "readiness_level": "Developing / High Skill Gap"
+    },
+    "secondary_role_skill_gap_comparison": {
+      "target_role": "Human Resources Specialist",
+      "role_readiness_percentage": 0.0,
+      "matched_core_skills": [],
+      "matched_secondary_skills": [],
+      "all_matched_skills": [],
+      "missing_critical_skills": [
+        "human resources",
+        "hr",
+        "employee engagement",
+        "human resource management",
+        "resource management",
+        "human resource",
+        "employee relations",
+        "shrm-cp",
+        "workday",
+        "hr software"
+      ],
+      "missing_bonus_skills": [
+        "training and development",
+        "retention",
+        "bamboohr",
+        "training programs",
+        "performance management",
+        "benefits administration",
+        "hris",
+        "hr certification",
+        "adp",
+        "employee satisfaction"
+      ],
+      "additional_transferable_skills": [
+        "backend",
+        "bash",
+        "data analysis",
+        "data ingestion",
+        "docker",
+        "etl",
+        "fastapi",
+        "flask",
+        "git",
+        "indexing",
+        "linux",
+        "mongodb",
+        "mysql",
+        "pandas",
+        "postgresql"
+      ],
+      "readiness_level": "Developing / High Skill Gap"
+    },
+    "resume_suggestions": {
+      "overall_resume_quality_score": 41.1,
+      "dimension_scores": {
+        "section_completeness_score": 66.7,
+        "role_keyword_alignment_score": 16.7,
+        "quantified_impact_score": 20.0,
+        "action_verb_quality_score": 56.0,
+        "length_and_structure_score": 70.0
+      },
+      "diagnostics": {
+        "word_count": 111,
+        "present_sections": [
+          "Summary / Objective",
+          "Work Experience",
+          "Education",
+          "Technical Skills"
+        ],
+        "missing_sections": [
+          "Projects",
+          "Certifications / Achievements"
+        ],
+        "quantified_metrics_found": [
+          "45%"
+        ],
+        "strong_action_verbs_used": [
+          "automated",
+          "built",
+          "developed",
+          "optimized"
+        ],
+        "weak_phrases_detected": []
+      },
+      "suggestions": [
+        {
+          "category": "Section Completeness",
+          "priority": "Medium",
+          "issue": "Missing or unclear resume sections: Projects, Certifications / Achievements.",
+          "recommendation": "Add dedicated Projects, Certifications / Achievements section headers so ATS parsers can segment your profile accurately."
+        },
+        {
+          "category": "Impact Quantification",
+          "priority": "High",
+          "issue": "Only 1 measurable metric(s) detected in your resume.",
+          "recommendation": "Where supported by your actual work, add real metrics to your experience or project bullets (e.g., dataset size processed, response time improvement %, team size, or number of features delivered). Do not add unverified numbers."
+        },
+        {
+          "category": "Target Role Keywords (Data Engineer)",
+          "priority": "High",
+          "issue": "Missing high-frequency core keywords for Data Engineer: spark, aws, warehousing, data warehousing, hadoop, big data.",
+          "recommendation": "If you have hands-on familiarity with spark, aws, warehousing, data warehousing, explicitly list them in your Technical Skills section and mention where you applied them in your projects or coursework."
+        },
+        {
+          "category": "Content Depth & Readability",
+          "priority": "High",
+          "issue": "Resume text is very brief (111 words).",
+          "recommendation": "Expand your Experience and Projects sections with 3-4 concise bullet points per entry detailing the problem solved, tools used, and actual outcome."
+        }
+      ]
+    }
+  }
+]

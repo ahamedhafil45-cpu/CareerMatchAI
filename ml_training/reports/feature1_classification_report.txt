@@ -1,0 +1,55 @@
+=== FEATURE 1A: 30-CLASS CAREER ROLE CLASSIFICATION REPORT ===
+Selected Best Model: Logistic Regression (Balanced, C=2.0)
+
+                              precision    recall  f1-score   support
+
+               AI Researcher     1.0000    1.0000    1.0000        34
+             AR/VR Developer     1.0000    1.0000    1.0000        35
+        Blockchain Developer     1.0000    1.0000    1.0000        37
+            Business Analyst     1.0000    1.0000    1.0000        34
+             Cloud Architect     0.9744    1.0000    0.9870        38
+              Cloud Engineer     1.0000    0.9722    0.9859        36
+              Content Writer     1.0000    1.0000    1.0000        36
+       Cybersecurity Analyst     1.0000    1.0000    1.0000        37
+                Data Analyst     1.0000    0.9870    0.9935        77
+              Data Architect     1.0000    1.0000    1.0000        34
+               Data Engineer     1.0000    1.0000    1.0000       113
+              Data Scientist     0.9920    1.0000    0.9960       124
+      Database Administrator     1.0000    1.0000    1.0000        37
+             DevOps Engineer     1.0000    1.0000    1.0000        40
+Digital Marketing Specialist     1.0000    1.0000    1.0000        39
+       E-Commerce Specialist     1.0000    1.0000    1.0000        40
+        Full Stack Developer     1.0000    1.0000    1.0000        37
+              Game Developer     1.0000    1.0000    1.0000        36
+  Human Resources Specialist     1.0000    1.0000    1.0000        41
+       IT Support Specialist     1.0000    1.0000    1.0000        33
+   Machine Learning Engineer     1.0000    1.0000    1.0000        42
+        Mobile App Developer     1.0000    1.0000    1.0000        37
+             Product Manager     1.0000    1.0000    1.0000       114
+             Project Manager     1.0000    1.0000    1.0000         8
+                 QA Engineer     1.0000    1.0000    1.0000        37
+           Robotics Engineer     1.0000    1.0000    1.0000        38
+           Software Engineer     1.0000    1.0000    1.0000       128
+        System Administrator     1.0000    1.0000    1.0000        36
+              UI/UX Designer     1.0000    1.0000    1.0000        72
+              UI/UX Engineer     1.0000    1.0000    1.0000        76
+
+                    accuracy                         0.9987      1526
+                   macro avg     0.9989    0.9986    0.9987      1526
+                weighted avg     0.9987    0.9987    0.9987      1526
+
+
+=== FEATURE 1B: 5-CLASS MACRO DOMAIN CLASSIFICATION REPORT ===
+Selected Best Model: Linear SVM (Calibrated LinearSVC, Balanced)
+
+                        precision    recall  f1-score   support
+
+  BUSINESS-DEVELOPMENT     0.9091    0.9091    0.9091        11
+               FINANCE     0.8699    0.9695    0.9170       131
+                    HR     1.0000    0.1818    0.3077        11
+INFORMATION-TECHNOLOGY     0.9871    0.9792    0.9831      1012
+                 SALES     0.8387    0.8966    0.8667        29
+
+              accuracy                         0.9682      1194
+             macro avg     0.9209    0.7872    0.7967      1194
+          weighted avg     0.9700    0.9682    0.9661      1194

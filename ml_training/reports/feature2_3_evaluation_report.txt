@@ -1,0 +1,39 @@
+=== FEATURE 2: SMART JOB RECOMMENDATION RANKING EVALUATION ===
+
+Method A: TF-IDF Cosine Similarity Only:
+  {"Precision@1": 0.442, "Precision@3": 0.426, "Precision@5": 0.4004, "Precision@10": 0.3602, "Recall@5": 0.3131, "Recall@10": 0.5546, "NDCG@5": 0.9463, "NDCG@10": 0.9597, "MRR": 0.6388}
+
+Method B: Skill Set Overlap Only:
+  {"Precision@1": 0.612, "Precision@3": 0.584, "Precision@5": 0.5716, "Precision@10": 0.4966, "Recall@5": 0.4344, "Recall@10": 0.7484, "NDCG@5": 0.9645, "NDCG@10": 0.9749, "MRR": 0.7551}
+
+Method C: Hybrid Recommender (TF-IDF + Skills + Category + Experience):
+  {"Precision@1": 0.604, "Precision@3": 0.5587, "Precision@5": 0.5168, "Precision@10": 0.4548, "Recall@5": 0.3829, "Recall@10": 0.6785, "NDCG@5": 0.9618, "NDCG@10": 0.9715, "MRR": 0.7524}
+
+
+=== FEATURE 3A: JOB MATCH SCORE REGRESSION EVALUATION ===
+
+Ridge Regression (7 features):
+  {"val_r2": 0.8562, "test_mae": 0.0101, "test_rmse": 0.0145, "test_r2": 0.839, "test_within_5pct_accuracy": 0.9875, "train_time_seconds": 0.01}
+
+Random Forest Regressor (7 features, max_depth=12):
+  {"val_r2": 0.8957, "test_mae": 0.0086, "test_rmse": 0.0125, "test_r2": 0.8798, "test_within_5pct_accuracy": 0.9925, "train_time_seconds": 1.21}
+
+HistGradientBoostingRegressor (7 features):
+  {"val_r2": 0.8958, "test_mae": 0.0086, "test_rmse": 0.0125, "test_r2": 0.8809, "test_within_5pct_accuracy": 0.9916, "train_time_seconds": 0.51}
+
+HistGradientBoostingRegressor (6 Live Resume Features - No position_score):
+  {"val_r2": 0.5515, "test_mae": 0.0166, "test_rmse": 0.0229, "test_r2": 0.5986, "test_within_5pct_accuracy": 0.9558, "train_time_seconds": 0.47}
+
+
+=== FEATURE 3B: JOB MATCH TIER CLASSIFICATION REPORT ===
+Selected Classifier: Random Forest Classifier (Balanced, max_depth=12)
+
+                 precision    recall  f1-score   support
+
+strong_positive     0.1505    0.7778    0.2523       126
+medium_positive     0.8289    0.7522    0.7887     10672
+  weak_positive     0.7375    0.7803    0.7583      7987
+
+       accuracy                         0.7643     18785
+      macro avg     0.5723    0.7701    0.5997     18785
+   weighted avg     0.7855    0.7643    0.7722     18785

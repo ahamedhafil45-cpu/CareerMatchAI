@@ -1,0 +1,178 @@
+{
+  "random_seed": 42,
+  "feature2_smart_job_recommendation": {
+    "dataset": "cleaned_jobs.csv + cleaned_matches.csv",
+    "total_jobs_indexed": 1197,
+    "test_candidates_evaluated": 500,
+    "best_method_selected": "Method C: Hybrid Recommender (TF-IDF + Skills + Category + Experience)",
+    "ranking_comparison": {
+      "Method A: TF-IDF Cosine Similarity Only": {
+        "Precision@1": 0.442,
+        "Precision@3": 0.426,
+        "Precision@5": 0.4004,
+        "Precision@10": 0.3602,
+        "Recall@5": 0.3131,
+        "Recall@10": 0.5546,
+        "NDCG@5": 0.9463,
+        "NDCG@10": 0.9597,
+        "MRR": 0.6388
+      },
+      "Method B: Skill Set Overlap Only": {
+        "Precision@1": 0.612,
+        "Precision@3": 0.584,
+        "Precision@5": 0.5716,
+        "Precision@10": 0.4966,
+        "Recall@5": 0.4344,
+        "Recall@10": 0.7484,
+        "NDCG@5": 0.9645,
+        "NDCG@10": 0.9749,
+        "MRR": 0.7551
+      },
+      "Method C: Hybrid Recommender (TF-IDF + Skills + Category + Experience)": {
+        "Precision@1": 0.604,
+        "Precision@3": 0.5587,
+        "Precision@5": 0.5168,
+        "Precision@10": 0.4548,
+        "Recall@5": 0.3829,
+        "Recall@10": 0.6785,
+        "NDCG@5": 0.9618,
+        "NDCG@10": 0.9715,
+        "MRR": 0.7524
+      }
+    }
+  },
+  "feature3_job_match_score": {
+    "dataset": "cleaned_matches.csv",
+    "total_pairs": 122560,
+    "splitting_strategy": "GroupShuffleSplit by canonical_candidate_id (70% Train / 15% Val / 15% Test)",
+    "candidate_overlap_across_splits": 0,
+    "train_pairs": 85537,
+    "val_pairs": 18238,
+    "test_pairs": 18785,
+    "unique_train_candidates": 5572,
+    "unique_val_candidates": 1194,
+    "unique_test_candidates": 1195,
+    "match_score_explanation": "The Job Match Score (0-100%) measures technical and profile alignment between a candidate's resume and a job's stated requirements across four transparent components: (1) Required Skill Coverage (40% weight: ratio of matched job skills to required job skills), (2) Semantic Text & Role Similarity (35% weight: TF-IDF cosine similarity between resume and job description), (3) Career Category Alignment (15% weight: match between candidate domain and job category), and (4) Experience & Education Alignment (10% weight: candidate years of experience and degree vs. job requirement). NOTE: This score quantifies requirement alignment only and is NOT a probability of being hired.",
+    "regression_comparison": {
+      "Ridge Regression (7 features)": {
+        "val_r2": 0.8562,
+        "test_mae": 0.0101,
+        "test_rmse": 0.0145,
+        "test_r2": 0.839,
+        "test_within_5pct_accuracy": 0.9875,
+        "train_time_seconds": 0.01
+      },
+      "Random Forest Regressor (7 features, max_depth=12)": {
+        "val_r2": 0.8957,
+        "test_mae": 0.0086,
+        "test_rmse": 0.0125,
+        "test_r2": 0.8798,
+        "test_within_5pct_accuracy": 0.9925,
+        "train_time_seconds": 1.21
+      },
+      "HistGradientBoostingRegressor (7 features)": {
+        "val_r2": 0.8958,
+        "test_mae": 0.0086,
+        "test_rmse": 0.0125,
+        "test_r2": 0.8809,
+        "test_within_5pct_accuracy": 0.9916,
+        "train_time_seconds": 0.51
+      },
+      "HistGradientBoostingRegressor (6 Live Resume Features - No position_score)": {
+        "val_r2": 0.5515,
+        "test_mae": 0.0166,
+        "test_rmse": 0.0229,
+        "test_r2": 0.5986,
+        "test_within_5pct_accuracy": 0.9558,
+        "train_time_seconds": 0.47
+      }
+    },
+    "tier_classification_classes": [
+      "strong_positive",
+      "medium_positive",
+      "weak_positive"
+    ],
+    "best_tier_classifier": "Random Forest Classifier (Balanced, max_depth=12)",
+    "tier_classification_comparison": {
+      "Logistic Regression (Balanced)": {
+        "val_accuracy": 0.6739,
+        "test_accuracy": 0.6791,
+        "test_macro_precision": 0.5132,
+        "test_macro_recall": 0.7506,
+        "test_macro_f1": 0.514,
+        "test_weighted_f1": 0.701,
+        "train_time_seconds": 1.47,
+        "confusion_matrix": [
+          [
+            111,
+            15,
+            0
+          ],
+          [
+            1421,
+            6745,
+            2506
+          ],
+          [
+            69,
+            2017,
+            5901
+          ]
+        ]
+      },
+      "Linear SVM (Balanced)": {
+        "val_accuracy": 0.7482,
+        "test_accuracy": 0.7462,
+        "test_macro_precision": 0.6181,
+        "test_macro_recall": 0.5508,
+        "test_macro_f1": 0.5716,
+        "test_weighted_f1": 0.7446,
+        "train_time_seconds": 0.47,
+        "confusion_matrix": [
+          [
+            21,
+            105,
+            0
+          ],
+          [
+            33,
+            8469,
+            2170
+          ],
+          [
+            3,
+            2456,
+            5528
+          ]
+        ]
+      },
+      "Random Forest Classifier (Balanced, max_depth=12)": {
+        "val_accuracy": 0.7634,
+        "test_accuracy": 0.7643,
+        "test_macro_precision": 0.5723,
+        "test_macro_recall": 0.7701,
+        "test_macro_f1": 0.5997,
+        "test_weighted_f1": 0.7722,
+        "train_time_seconds": 0.92,
+        "confusion_matrix": [
+          [
+            98,
+            28,
+            0
+          ],
+          [
+            427,
+            8027,
+            2218
+          ],
+          [
+            126,
+            1629,
+            6232
+          ]
+        ]
+      }
+    },
+    "best_tier_classification_report_text": "                 precision    recall  f1-score   support\n\nstrong_positive     0.1505    0.7778    0.2523       126\nmedium_positive     0.8289    0.7522    0.7887     10672\n  weak_positive     0.7375    0.7803    0.7583      7987\n\n       accuracy                         0.7643     18785\n      macro avg     0.5723    0.7701    0.5997     18785\n   weighted avg     0.7855    0.7643    0.7722     18785\n"
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "stage": "Stage 8 & Stage 9 Complete Frontend-Backend Integration & Website Testing",
+  "workbook_path": "C:\\Users\\Ahamed Hafil\\OneDrive\\Desktop\\CareerMatch Ai\\backend/storage/careermatch_database.xlsx",
+  "tests": {
+    "Test_1_Login_And_User_Access": {
+      "title": "Login, Registration, Invalid Credentials (HTTP 401), Duplicate Check (HTTP 409) & Empty State",
+      "status": "Passed",
+      "details": {
+        "primary_user": "ahamedhafil@email.com",
+        "jwt_issued": true,
+        "invalid_password_http_status": 401,
+        "invalid_password_message": "Invalid email or password.",
+        "duplicate_email_http_status": 409,
+        "new_user_empty_dashboard_has_data": false,
+        "new_user_empty_dashboard_kpis": {
+          "total_resume_analyses": 0,
+          "recommended_jobs_count": 0,
+          "average_job_match_score": 0.0,
+          "total_identified_skills": 0
+        }
+      }
+    },
+    "Test_2_Resume_Upload_Validation": {
+      "title": "Resume Upload Validation (.txt rejected & scanned/blank PDF rejected with clear user messages)",
+      "status": "Passed",
+      "details": {
+        "non_pdf_txt_status": 422,
+        "non_pdf_txt_message": "Invalid file format. Only PDF (.pdf) resume files are accepted.",
+        "scanned_blank_pdf_status": 422,
+        "scanned_blank_pdf_message": "Unable to extract sufficient selectable text from this PDF (fewer than 15 words detected). This file appears to be a scanned image PDF without a text layer, and OCR is not enabled. Please upload a text-selectable PDF exported from Word, Google Docs, or LaTeX."
+      }
+    },
+    "Test_3_Multi_Resume_ML_Analysis": {
+      "title": "Multi-Resume ML Analysis across 4 Distinct PDFs (Data Scientist, Full Stack, HR Specialist, Financial Analyst)",
+      "status": "Passed",
+      "details": {
+        "resumes_analyzed": 4,
+        "predicted_roles": [
+          "Data Scientist",
+          "Full Stack Developer",
+          "Human Resources Specialist",
+          "Data Analyst"
+        ],
+        "predicted_domains": [
+          "INFORMATION-TECHNOLOGY",
+          "INFORMATION-TECHNOLOGY",
+          "HR",
+          "INFORMATION-TECHNOLOGY"
+        ],
+        "skills_counts": [
+          42,
+          37,
+          30,
+          20
+        ],
+        "distinct_skills_verified": true,
+        "distinct_predictions_verified": true,
+        "resume_text_returned_for_live_reaudit": true
+      }
+    },
+    "Test_4_Dynamic_Job_Recommendations": {
+      "title": "Dynamic TF-IDF + Cosine + Skill Overlap Job Recommendations per Candidate Profile",
+      "status": "Passed",
+      "details": {
+        "data_scientist_top3_jobs": [
+          "Machine Learning Engineer",
+          "Data Scientist",
+          "AI Researcher"
+        ],
+        "fullstack_top3_jobs": [
+          "Full Stack Developer",
+          "Software Engineer",
+          "UI/UX Engineer"
+        ],
+        "hr_manager_top3_jobs": [
+          "Human Resources Specialist",
+          "Chief Human Resource Officer",
+          "Human Resources Manager"
+        ],
+        "recommendations_change_dynamically": true,
+        "catalog_total_jobs": 1197
+      }
+    },
+    "Test_5_Job_Match_Score": {
+      "title": "Calibrated Ridge Regression + MLP Tier Job Match Scoring across Aligned & Mismatched Pairs",
+      "status": "Passed",
+      "details": {
+        "ds_vs_ml_engineer_score": 99.0,
+        "ds_vs_hr_manager_score": 25.0,
+        "hr_vs_hr_manager_score": 70.6
+      }
+    },
+    "Test_6_Skill_Gap_Analysis": {
+      "title": "Skill Gap Analysis across 30 Benchmark Roles (Matched, Missing, Additional & Learning Roadmap)",
+      "status": "Passed",
+      "details": {
+        "total_supported_roles": 30,
+        "ds_readiness_pct": 60.0,
+        "devops_readiness_pct": 20.0,
+        "fullstack_readiness_pct": 3.3
+      }
+    },
+    "Test_7_Resume_Suggestions": {
+      "title": "6-Dimension NLP Resume Audit, Weak Phrase Detection & Faithful Improvement Suggestions",
+      "status": "Passed",
+      "details": {
+        "strong_resume_quality_score": 79.5,
+        "weak_resume_quality_score": 25.2,
+        "weak_phrases_detected": [
+          "Responsible for",
+          "Worked on",
+          "helped with",
+          "Duties included"
+        ],
+        "suggestions_count_for_weak_resume": 8,
+        "dimension_score_keys": [
+          "section_completeness_score",
+          "role_keyword_alignment_score",
+          "quantified_impact_score",
+          "action_verb_quality_score",
+          "length_and_structure_score"
+        ]
+      }
+    },
+    "Test_8_Analysis_History": {
+      "title": "Analysis History Persistence, Detail View, Record Deletion & Cross-User HTTP 403 Isolation",
+      "status": "Passed",
+      "details": {
+        "user_c_records_before_delete": 2,
+        "detail_lookup_verified": true,
+        "cross_user_delete_http_status": 403,
+        "user_c_records_after_delete": 1,
+        "primary_user_records_count": 10
+      }
+    },
+    "Test_9_Dashboard_Live_Summary": {
+      "title": "Dashboard Live KPIs, Skills Distribution Chart, Top Jobs & Recent Activity Feed",
+      "status": "Passed",
+      "details": {
+        "has_data": true,
+        "kpis": {
+          "total_resume_analyses": 10,
+          "recommended_jobs_count": 100,
+          "average_job_match_score": 56.8,
+          "total_identified_skills": 69
+        },
+        "skills_distribution_categories": 5,
+        "top_job_recommendations_count": 5,
+        "recent_activities_count": 6
+      }
+    },
+    "Test_10_Excel_Swagger_And_Frontend_Build": {
+      "title": "Excel 5-Worksheet Persistence, FastAPI Swagger (/docs) & Vite Production Build",
+      "status": "Passed",
+      "details": {
+        "excel_sheet_row_counts": {
+          "Users": 15,
+          "ResumeDetails": 21,
+          "AnalysisResults": 21,
+          "JobRecommendations": 210,
+          "AnalysisHistory": 21
+        },
+        "swagger_http_status": 200,
+        "openapi_paths_count": 20,
+        "health_status": "healthy",
+        "vite_production_bundle_built": true
+      }
+    }
+  },
+  "multi_resume_comparison": [
+    {
+      "label": "Data Scientist Resume",
+      "filename": "Ahamed_Hafil_Senior_Data_Scientist.pdf",
+      "analysis_id": "anl_758c50a554",
+      "predicted_career_role": "Data Scientist",
+      "predicted_macro_domain": "INFORMATION-TECHNOLOGY",
+      "role_confidence_percentage": 32.54,
+      "total_skills_identified": 42,
+      "sample_skills": [
+        "python",
+        "machine learning",
+        "sql",
+        "deep learning",
+        "natural language processing",
+        "data science",
+        "power bi",
+        "artificial intelligence"
+      ],
+      "resume_quality_score": 79.5,
+      "top_recommended_job": "Machine Learning Engineer",
+      "top_job_match_score": 99.0
+    },
+    {
+      "label": "Full Stack Developer Resume",
+      "filename": "Priya_Nair_FullStack_Engineer.pdf",
+      "analysis_id": "anl_7dced14ced",
+      "predicted_career_role": "Full Stack Developer",
+      "predicted_macro_domain": "INFORMATION-TECHNOLOGY",
+      "role_confidence_percentage": 40.46,
+      "total_skills_identified": 37,
+      "sample_skills": [
+        "javascript",
+        "html",
+        "mongodb",
+        "react",
+        "css",
+        "git",
+        "redis",
+        "api"
+      ],
+      "resume_quality_score": 64.2,
+      "top_recommended_job": "Full Stack Developer",
+      "top_job_match_score": 96.2
+    },
+    {
+      "label": "HR Specialist Resume",
+      "filename": "Marcus_Vance_HR_Talent_Manager.pdf",
+      "analysis_id": "anl_3729ab9a45",
+      "predicted_career_role": "Human Resources Specialist",
+      "predicted_macro_domain": "HR",
+      "role_confidence_percentage": 77.08,
+      "total_skills_identified": 30,
+      "sample_skills": [
+        "human resource management",
+        "consulting",
+        "training and development",
+        "employee relations",
+        "performance management",
+        "email",
+        "coordination",
+        "talent acquisition"
+      ],
+      "resume_quality_score": 35.9,
+      "top_recommended_job": "Human Resources Specialist",
+      "top_job_match_score": 94.5
+    },
+    {
+      "label": "Financial Analyst Resume",
+      "filename": "Elena_Rostova_Financial_Analyst.pdf",
+      "analysis_id": "anl_498686780d",
+      "predicted_career_role": "Data Analyst",
+      "predicted_macro_domain": "INFORMATION-TECHNOLOGY",
+      "role_confidence_percentage": 38.01,
+      "total_skills_identified": 20,
+      "sample_skills": [
+        "excel",
+        "sql",
+        "power bi",
+        "tableau",
+        "financial analysis",
+        "sap",
+        "risk management",
+        "financial modeling"
+      ],
+      "resume_quality_score": 39.7,
+      "top_recommended_job": "Data Analyst",
+      "top_job_match_score": 62.3
+    }
+  ],
+  "job_match_matrix": [
+    {
+      "candidate": "Data Scientist",
+      "target_job": "Senior Machine Learning Engineer",
+      "match_score_percentage": 99.0,
+      "ml_match_tier": "strong_positive",
+      "matched_skills_count": 9,
+      "missing_skills_count": 0
+    },
+    {
+      "candidate": "Data Scientist",
+      "target_job": "Human Resources Manager",
+      "match_score_percentage": 25.0,
+      "ml_match_tier": "weak_positive",
+      "matched_skills_count": 0,
+      "missing_skills_count": 8
+    },
+    {
+      "candidate": "HR Specialist",
+      "target_job": "Human Resources Manager",
+      "match_score_percentage": 70.6,
+      "ml_match_tier": "medium_positive",
+      "matched_skills_count": 5,
+      "missing_skills_count": 3
+    }
+  ],
+  "skill_gap_comparisons": [
+    {
+      "target_role": "Data Scientist",
+      "role_readiness_percentage": 60.0,
+      "readiness_level": "Moderate Readiness",
+      "matched_skills": [
+        "python",
+        "tableau",
+        "r",
+        "tensorflow",
+        "scikit-learn",
+        "sql",
+        "data scientist",
+        "deep learning",
+        "power bi",
+        "machine learning models",
+        "pandas"
+      ],
+      "missing_critical_skills": [
+        "data visualization",
+        "statistics",
+        "matplotlib"
+      ]
+    },
+    {
+      "target_role": "DevOps Engineer",
+      "role_readiness_percentage": 20.0,
+      "readiness_level": "Developing / High Skill Gap",
+      "matched_skills": [
+        "aws",
+        "python",
+        "docker"
+      ],
+      "missing_critical_skills": [
+        "devops",
+        "azure",
+        "kubernetes",
+        "ci/cd",
+        "ansible",
+        "jenkins",
+        "bash"
+      ]
+    },
+    {
+      "target_role": "Full Stack Developer",
+      "role_readiness_percentage": 3.3,
+      "readiness_level": "Developing / High Skill Gap",
+      "matched_skills": [
+        "git"
+      ],
+      "missing_critical_skills": [
+        "javascript",
+        "mongodb",
+        "web applications",
+        "node.js",
+        "mysql",
+        "full stack",
+        "css",
+        "react",
+        "agile",
+        "scrum"
+      ]
+    }
+  ],
+  "excel_sheet_counts": {
+    "Users": 15,
+    "ResumeDetails": 21,
+    "AnalysisResults": 21,
+    "JobRecommendations": 210,
+    "AnalysisHistory": 21
+  },
+  "passed_count": 10,
+  "failed_count": 0
+}

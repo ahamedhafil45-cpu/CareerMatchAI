@@ -1,0 +1,45 @@
+services:
+  - type: web
+    name: careermatch-ai-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: APP_NAME
+        value: CareerMatch AI API
+      - key: API_V1_PREFIX
+        value: /api/v1
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: JWT_ALGORITHM
+        value: HS256
+      - key: JWT_ACCESS_TOKEN_EXPIRE_MINUTES
+        value: "1440"
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false
+      - key: MAX_UPLOAD_SIZE_MB
+        value: "10"
+      - key: EXCEL_DB_PATH
+        value: backend/storage/careermatch_database.xlsx
+      - key: RESUME_UPLOAD_DIR
+        value: backend/storage/resumes
+      - key: MODELS_ROOT_DIR
+        value: ml_training/models
+    disk:
+      name: careermatch-data
+      mountPath: /app/backend/storage
+      sizeGB: 1
+
+  - type: web
+    name: careermatch-ai-frontend
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_BASE_URL
+        sync: false

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 394" width="504" height="394">
+<rect width="100%" height="100%" fill="#FFFFFF" rx="12"/>
+<text x="24" y="36" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Feature 3B: Job Match Tier Confusion Matrix (Random Forest Classifier (Balanced, max_depth=12))</text>
+<text x="24" y="56" font-family="Inter, Arial, sans-serif" font-size="12" fill="#475569">Rows = Actual Class | Columns = Predicted Class (Held-Out Test Split)</text>
+<text x="249" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#334155">strong_positiv</text>
+<text x="327" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#334155">medium_positiv</text>
+<text x="405" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#334155">weak_positive</text>
+<text x="198" y="143" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">strong_positive</text>
+<rect x="212" y="102" width="74" height="74" rx="6" fill="#818CF8" stroke="#E2E8F0"/>
+<text x="249" y="144" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">98</text>
+<rect x="290" y="102" width="74" height="74" rx="6" fill="#FEE2E2" stroke="#E2E8F0"/>
+<text x="327" y="144" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#991B1B">28</text>
+<rect x="368" y="102" width="74" height="74" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="405" y="144" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#94A3B8">0</text>
+<text x="198" y="221" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">medium_positive</text>
+<rect x="212" y="180" width="74" height="74" rx="6" fill="#FEE2E2" stroke="#E2E8F0"/>
+<text x="249" y="222" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#991B1B">427</text>
+<rect x="290" y="180" width="74" height="74" rx="6" fill="#4F46E5" stroke="#E2E8F0"/>
+<text x="327" y="222" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">8027</text>
+<rect x="368" y="180" width="74" height="74" rx="6" fill="#FEE2E2" stroke="#E2E8F0"/>
+<text x="405" y="222" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#991B1B">2218</text>
+<text x="198" y="299" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">weak_positive</text>
+<rect x="212" y="258" width="74" height="74" rx="6" fill="#FEE2E2" stroke="#E2E8F0"/>
+<text x="249" y="300" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#991B1B">126</text>
+<rect x="290" y="258" width="74" height="74" rx="6" fill="#FEE2E2" stroke="#E2E8F0"/>
+<text x="327" y="300" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#991B1B">1629</text>
+<rect x="368" y="258" width="74" height="74" rx="6" fill="#4F46E5" stroke="#E2E8F0"/>
+<text x="405" y="300" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">6232</text>
+</svg>

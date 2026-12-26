@@ -1,0 +1,166 @@
+{
+  "project": "CareerMatch AI",
+  "stage": "Stage 6 - Production Model Registry",
+  "saved_at_utc": "2026-11-09T04:55:52.010933+00:00",
+  "random_seed": 42,
+  "preprocessing_module": "ml_training.preprocessing.text_cleaner & ml_training.preprocessing.skill_standardizer",
+  "models": {
+    "resume_role_classifier": {
+      "algorithm": "LogisticRegression(C=2.0, class_weight='balanced', max_iter=1000)",
+      "vectorizer": "TfidfVectorizer(ngram_range=(1, 2), max_features=25000, sublinear_tf=True)",
+      "dataset_version": "cleaned_resume_roles.csv (10,173 leakage-free rows, 30 classes)",
+      "train_val_test_split": "7,121 Train / 1,526 Val / 1,526 Test (Stratified)",
+      "evaluation_metrics": {
+        "val_accuracy": 0.9993,
+        "test_accuracy": 0.9987,
+        "test_top3_accuracy": 1.0,
+        "test_macro_precision": 0.9989,
+        "test_macro_recall": 0.9986,
+        "test_macro_f1": 0.9987,
+        "test_weighted_precision": 0.9987,
+        "test_weighted_recall": 0.9987,
+        "test_weighted_f1": 0.9987,
+        "avg_inference_ms_per_sample": 0.0178,
+        "train_time_seconds": 5.62
+      },
+      "artifact_paths": [
+        "resume_classifier/role_classifier_logreg.pkl",
+        "resume_classifier/role_tfidf_vectorizer.pkl"
+      ]
+    },
+    "resume_domain_classifier": {
+      "algorithm": "CalibratedClassifierCV(LinearSVC(C=0.5, class_weight='balanced'), cv=3)",
+      "vectorizer": "TfidfVectorizer(ngram_range=(1, 2), max_features=20000, sublinear_tf=True)",
+      "dataset_version": "cleaned_cv_unique_profiles.csv (7,956 unique rows, 5 macro domains)",
+      "train_val_test_split": "5,569 Train / 1,193 Val / 1,194 Test (Stratified)",
+      "evaluation_metrics": {
+        "val_accuracy": 0.964,
+        "test_accuracy": 0.9682,
+        "test_top3_accuracy": 1.0,
+        "test_macro_precision": 0.9209,
+        "test_macro_recall": 0.7872,
+        "test_macro_f1": 0.7967,
+        "test_weighted_precision": 0.97,
+        "test_weighted_recall": 0.9682,
+        "test_weighted_f1": 0.9661,
+        "avg_inference_ms_per_sample": 0.0121,
+        "train_time_seconds": 0.59
+      },
+      "artifact_paths": [
+        "resume_classifier/domain_classifier_svm.pkl",
+        "resume_classifier/domain_tfidf_vectorizer.pkl",
+        "resume_classifier/role_to_domain_mapping.json"
+      ]
+    },
+    "job_recommendation_engine": {
+      "algorithm": "Hybrid Content-Based Recommender (Smoothed Skill Overlap + TF-IDF Cosine + Role/Domain + Experience)",
+      "dataset_version": "cleaned_jobs.csv (1,167 jobs) + cleaned_resume_roles.csv (30 canonical role postings) = 1,197 jobs",
+      "evaluation_metrics": {
+        "Precision@1": 0.604,
+        "Precision@3": 0.5587,
+        "Precision@5": 0.5168,
+        "Precision@10": 0.4548,
+        "Recall@5": 0.3829,
+        "Recall@10": 0.6785,
+        "NDCG@5": 0.9618,
+        "NDCG@10": 0.9715,
+        "MRR": 0.7524
+      },
+      "artifact_paths": [
+        "job_recommendation/job_recommender_index.pkl",
+        "job_recommendation/curated_role_skill_benchmarks.json",
+        "job_recommendation/skill_taxonomy_config.json"
+      ]
+    },
+    "job_matching_models": {
+      "regressor_algorithm": "HistGradientBoostingRegressor(max_iter=150, max_depth=8)",
+      "tier_classifier_algorithm": "RandomForestClassifier(n_estimators=80, max_depth=12, class_weight='balanced')",
+      "dataset_version": "cleaned_matches.csv (122,560 candidate-job pairs, grouped by canonical_candidate_id)",
+      "train_val_test_split": "85,537 Train / 18,238 Val / 18,785 Test (0 candidate overlap)",
+      "regression_metrics": {
+        "val_r2": 0.5515,
+        "test_mae": 0.0166,
+        "test_rmse": 0.0229,
+        "test_r2": 0.5986,
+        "test_within_5pct_accuracy": 0.9558,
+        "train_time_seconds": 0.47
+      },
+      "tier_classification_metrics": {
+        "val_accuracy": 0.7634,
+        "test_accuracy": 0.7643,
+        "test_macro_precision": 0.5723,
+        "test_macro_recall": 0.7701,
+        "test_macro_f1": 0.5997,
+        "test_weighted_f1": 0.7722,
+        "train_time_seconds": 0.92
+      },
+      "artifact_paths": [
+        "job_matching/match_score_regressor_hgb.pkl",
+        "job_matching/match_tier_classifier_rf.pkl",
+        "job_matching/hybrid_match_scoring_config.json"
+      ]
+    },
+    "skill_gap_and_resume_suggestions": {
+      "methodology": "Frequency-Weighted Taxonomy Set-Algebra Engine + 6-Dimension NLP Diagnostic Engine",
+      "evaluation_metrics": {
+        "methodology": "Frequency-Weighted Taxonomy & Set-Algebra Benchmark Engine (30 canonical roles, 9,430 canonical skills)",
+        "why_rule_and_nlp_based": "Skill gap identification requires exact deterministic verification of which required target-role skills are present or absent in the candidate's resume. A probabilistic classifier could hallucinate matched or missing skills, whereas set-algebra over standardized NLP-extracted skills guarantees 100% mathematical consistency.",
+        "test_cases_evaluated": 200,
+        "set_partition_consistency_accuracy": 1.0,
+        "avg_readiness_matched_role_pct": 72.4,
+        "avg_readiness_unrelated_role_pct": 0.08,
+        "discrimination_margin_pct": 72.32
+      },
+      "artifact_paths": [
+        "job_recommendation/curated_role_skill_benchmarks.json",
+        "job_recommendation/skill_taxonomy_config.json"
+      ]
+    }
+  },
+  "files_inventory": {
+    "resume_classifier/role_classifier_logreg.pkl": {
+      "size_bytes": 6004455,
+      "sha256": "899ad211c72988402e3781f51606f58273414f957a5b88e46ff5ca4e820d3f2a"
+    },
+    "resume_classifier/role_tfidf_vectorizer.pkl": {
+      "size_bytes": 1112647,
+      "sha256": "46f9aee3c1413cb0c5fdcce8932e1fc44d701f51c4b0baa80a00be60ccb79f12"
+    },
+    "resume_classifier/domain_classifier_svm.pkl": {
+      "size_bytes": 2405869,
+      "sha256": "80440c75b5ef7fc4ce2181382c4006a9179684131feb648edbbe74495e2bb462"
+    },
+    "resume_classifier/domain_tfidf_vectorizer.pkl": {
+      "size_bytes": 875196,
+      "sha256": "ce20a3f9e3bb71186673f5997b538c2dd675b19b8d1c0b94cc061f7c4fa62786"
+    },
+    "resume_classifier/role_to_domain_mapping.json": {
+      "size_bytes": 1432,
+      "sha256": "4adb6921903264314208e67eca93a446af02c356e8773ce684a372daf1a8d08a"
+    },
+    "job_recommendation/job_recommender_index.pkl": {
+      "size_bytes": 6910536,
+      "sha256": "f3075b483b026377ea1ce90877c88b530636e773905657a21182e0da01384a1e"
+    },
+    "job_recommendation/curated_role_skill_benchmarks.json": {
+      "size_bytes": 36980,
+      "sha256": "4da198915b86a6777cc1423bd56ef1ab15c6f09c57b1278b1baf5b375708b408"
+    },
+    "job_recommendation/skill_taxonomy_config.json": {
+      "size_bytes": 1147682,
+      "sha256": "c828b190bdbbc9d859d11561df6512161ca65317adb35ab7d39d403f5f6b56df"
+    },
+    "job_matching/match_score_regressor_hgb.pkl": {
+      "size_bytes": 550216,
+      "sha256": "3219f8ac3d857ae5dabc1e6e2ea813f6a4c639f3a67f3222fada977bf8d28c1c"
+    },
+    "job_matching/match_tier_classifier_rf.pkl": {
+      "size_bytes": 16413953,
+      "sha256": "605e6275564cf8bd2077a0c6c46cd045756e8e02526a63723824d30ae933c843"
+    },
+    "job_matching/hybrid_match_scoring_config.json": {
+      "size_bytes": 711,
+      "sha256": "f95a0633faed06f276a30447c4ae5d9ad4c7f6b815e15405a09832c5d1d15e0d"
+    }
+  }
+}

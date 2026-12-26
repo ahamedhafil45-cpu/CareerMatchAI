@@ -1,0 +1,21 @@
+{
+  "formula_name": "CareerMatch Calibrated Multi-Factor Alignment Score",
+  "version": "1.0.0",
+  "weights": {
+    "skill_coverage_weight": 0.45,
+    "semantic_similarity_weight": 0.3,
+    "role_domain_alignment_weight": 0.15,
+    "experience_education_alignment_weight": 0.1
+  },
+  "smoothing_parameters": {
+    "min_job_skill_denominator": 6,
+    "max_job_skill_denominator": 12,
+    "tfidf_cosine_scale_factor": 2.2
+  },
+  "tier_thresholds": {
+    "strong_match_min_pct": 75.0,
+    "moderate_match_min_pct": 50.0,
+    "developing_match_below_pct": 50.0
+  },
+  "disclaimer": "This score represents Resume-to-Job Requirement Alignment (0-100%) and is NOT the probability of being hired."
+}

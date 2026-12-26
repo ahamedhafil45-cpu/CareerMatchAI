@@ -1,0 +1,22 @@
+{
+  "feature4_skill_gap_analysis": {
+    "methodology": "Frequency-Weighted Taxonomy & Set-Algebra Benchmark Engine (30 canonical roles, 9,430 canonical skills)",
+    "why_rule_and_nlp_based": "Skill gap identification requires exact deterministic verification of which required target-role skills are present or absent in the candidate's resume. A probabilistic classifier could hallucinate matched or missing skills, whereas set-algebra over standardized NLP-extracted skills guarantees 100% mathematical consistency.",
+    "test_cases_evaluated": 200,
+    "set_partition_consistency_accuracy": 1.0,
+    "avg_readiness_matched_role_pct": 72.4,
+    "avg_readiness_unrelated_role_pct": 0.08,
+    "discrimination_margin_pct": 72.32
+  },
+  "feature5_resume_suggestions": {
+    "dataset_audit_note": "cleaned_resume_feedback.csv contains only 50 synthetic template rows with 3 generic bullet lines each. Training a generative model on 50 rows causes severe overfitting and repetitive outputs. Therefore, Feature 5 uses a transparent 6-Dimension NLP Diagnostic & Rule-Based Suggestion Engine that inspects the candidate's actual resume sections, quantified metrics, passive vs. strong action verbs, and target-role keyword gaps.",
+    "dimensions_evaluated": [
+      "Section Completeness (Summary, Experience, Education, Skills, Projects, Certifications)",
+      "Role Keyword & Skill Alignment",
+      "Quantified Impact & Metric Density",
+      "Action Verb Strength vs. Passive Phrasing Detection",
+      "Resume Length & Structural Readability"
+    ],
+    "hallucination_guardrail": "Strictly analyzes existing resume text and never invents qualifications, degrees, employers, or metrics."
+  }
+}
