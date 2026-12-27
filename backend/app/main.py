@@ -2,6 +2,7 @@
 CareerMatch AI — FastAPI Main Application Entrypoint
 """
 
+import os
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -47,11 +48,15 @@ app = FastAPI(
     redoc_url="/redoc",
 )
 
-# CORS middleware supporting all local Vite dev/preview origins
+# CORS middleware supporting configured frontend origins, Vercel deployments, and local dev
+cors_origin_regex = os.getenv(
+    "CORS_ALLOW_ORIGIN_REGEX",
+    r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$|^https://[a-zA-Z0-9-]+\.vercel\.app$",
+)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.CORS_ALLOWED_ORIGINS,
-    allow_origin_regex=r"https?://(localhost|127\.0\.0\.1)(:\d+)?",
+    allow_origin_regex=cors_origin_regex,
     allow_credentials=True,
     allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     allow_headers=["Authorization", "Content-Type", "X-User-Email"],
@@ -65,6 +70,17 @@ app.include_router(skill_gap.router, prefix=settings.API_V1_PREFIX)
 app.include_router(suggestions.router, prefix=settings.API_V1_PREFIX)
 app.include_router(history.router, prefix=settings.API_V1_PREFIX)
 app.include_router(dashboard.router, prefix=settings.API_V1_PREFIX)
+
+
+@app.api_route("/", methods=["GET", "HEAD"], tags=["System Health"])
+def root_status():
+    return {
+        "status": "ok",
+        "service": settings.APP_NAME,
+        "version": settings.APP_VERSION,
+        "health": "/health",
+        "docs": "/docs",
+    }
 
 
 @app.get("/health", tags=["System Health"])

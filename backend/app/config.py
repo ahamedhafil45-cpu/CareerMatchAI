@@ -44,7 +44,10 @@ class Settings:
         PROJECT_ROOT, os.getenv("MODELS_ROOT_DIR", "ml_training/models")
     )
     STORAGE_DIR: str = os.path.join(BACKEND_DIR, "storage")
-    RESUME_UPLOAD_DIR: str = os.path.join(BACKEND_DIR, "storage", "resumes")
+    RESUME_UPLOAD_DIR: str = os.path.join(
+        PROJECT_ROOT,
+        os.getenv("RESUME_UPLOAD_DIR", "backend/storage/resumes"),
+    )
     EXCEL_DB_PATH: str = os.path.join(
         PROJECT_ROOT,
         os.getenv("EXCEL_DB_PATH", "backend/storage/careermatch_database.xlsx"),

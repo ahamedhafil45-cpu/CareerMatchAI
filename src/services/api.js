@@ -1,11 +1,37 @@
 // CareerMatch AI – Centralized API Service (Stage 8 FastAPI + Excel Workbook Integration)
 
-const API_BASE_CANDIDATES = [
-  import.meta.env.VITE_API_BASE_URL,
-  '/api/v1',
-  'http://127.0.0.1:8000/api/v1',
-  'http://localhost:8000/api/v1',
-].filter(Boolean);
+function normalizeApiBaseUrl(rawUrl) {
+  if (!rawUrl || typeof rawUrl !== 'string') return '';
+  let clean = rawUrl.trim();
+  // Handle accidental "KEY=VALUE" paste in hosting environment variable UI
+  clean = clean.replace(/^(?:VITE_API_BASE_URL|VITE_API_URL)=/i, '').trim();
+  clean = clean.replace(/\/+$/, '');
+  if (!clean) return '';
+  if (!clean.endsWith('/api/v1')) {
+    clean = `${clean}/api/v1`;
+  }
+  return clean;
+}
+
+const CONFIGURED_API_BASE = normalizeApiBaseUrl(
+  import.meta.env.VITE_API_BASE_URL || import.meta.env.VITE_API_URL || ''
+);
+
+const IS_LOCAL_HOST =
+  typeof window !== 'undefined' &&
+  ['localhost', '127.0.0.1'].includes(window.location.hostname);
+
+const API_BASE_CANDIDATES = Array.from(
+  new Set(
+    [
+      CONFIGURED_API_BASE,
+      '/api/v1',
+      ...(IS_LOCAL_HOST
+        ? ['http://127.0.0.1:8000/api/v1', 'http://localhost:8000/api/v1']
+        : []),
+    ].filter(Boolean)
+  )
+);
 
 /**
  * Retrieve stored auth headers (JWT token + active user email)
@@ -50,7 +76,7 @@ async function apiRequest(endpoint, options = {}) {
     delete defaultHeaders['Content-Type'];
   }
 
-  const timeoutMs = options.timeoutMs || 45000;
+  const timeoutMs = options.timeoutMs || 60000;
   let lastError = null;
 
   for (const baseUrl of API_BASE_CANDIDATES) {
