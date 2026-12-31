@@ -7,6 +7,7 @@ and scoring configurations from ml_training/models/ once at startup.
 import json
 import os
 import re
+import threading
 from typing import Dict, Any, Set, List
 import joblib
 from backend.app.config import settings
@@ -15,6 +16,7 @@ from backend.app.config import settings
 class ModelRegistry:
     def __init__(self):
         self.loaded = False
+        self._load_lock = threading.Lock()
         self.models_root = settings.MODELS_ROOT_DIR
 
         self.role_classifier = None
@@ -40,43 +42,47 @@ class ModelRegistry:
         if self.loaded:
             return
 
-        res_dir = os.path.join(self.models_root, "resume_classifier")
-        rec_dir = os.path.join(self.models_root, "job_recommendation")
-        mat_dir = os.path.join(self.models_root, "job_matching")
+        with self._load_lock:
+            if self.loaded:
+                return
 
-        # 1. Resume Classifier Artifacts
-        self.role_classifier = joblib.load(os.path.join(res_dir, "role_classifier_logreg.pkl"))
-        self.role_vectorizer = joblib.load(os.path.join(res_dir, "role_tfidf_vectorizer.pkl"))
-        self.domain_classifier = joblib.load(os.path.join(res_dir, "domain_classifier_svm.pkl"))
-        self.domain_vectorizer = joblib.load(os.path.join(res_dir, "domain_tfidf_vectorizer.pkl"))
-        with open(os.path.join(res_dir, "role_to_domain_mapping.json"), "r", encoding="utf-8") as f:
-            self.role_to_domain_map = json.load(f)
+            res_dir = os.path.join(self.models_root, "resume_classifier")
+            rec_dir = os.path.join(self.models_root, "job_recommendation")
+            mat_dir = os.path.join(self.models_root, "job_matching")
 
-        # 2. Job Recommendation & Skill Taxonomy Artifacts
-        self.job_recommender_index = joblib.load(os.path.join(rec_dir, "job_recommender_index.pkl"))
-        with open(os.path.join(rec_dir, "curated_role_skill_benchmarks.json"), "r", encoding="utf-8") as f:
-            self.role_skill_benchmarks = json.load(f)
-        with open(os.path.join(rec_dir, "skill_taxonomy_config.json"), "r", encoding="utf-8") as f:
-            self.skill_taxonomy_config = json.load(f)
+            # 1. Resume Classifier Artifacts
+            self.role_classifier = joblib.load(os.path.join(res_dir, "role_classifier_logreg.pkl"))
+            self.role_vectorizer = joblib.load(os.path.join(res_dir, "role_tfidf_vectorizer.pkl"))
+            self.domain_classifier = joblib.load(os.path.join(res_dir, "domain_classifier_svm.pkl"))
+            self.domain_vectorizer = joblib.load(os.path.join(res_dir, "domain_tfidf_vectorizer.pkl"))
+            with open(os.path.join(res_dir, "role_to_domain_mapping.json"), "r", encoding="utf-8") as f:
+                self.role_to_domain_map = json.load(f)
 
-        self.canonical_skills = self.skill_taxonomy_config.get("skills", {})
-        self.synonyms_map = self.skill_taxonomy_config.get("synonyms_map", {})
-        self.single_word_skills = {s for s in self.canonical_skills if " " not in s}
-        self.multi_word_skills = [s for s in self.canonical_skills if " " in s]
+            # 2. Job Recommendation & Skill Taxonomy Artifacts
+            self.job_recommender_index = joblib.load(os.path.join(rec_dir, "job_recommender_index.pkl"))
+            with open(os.path.join(rec_dir, "curated_role_skill_benchmarks.json"), "r", encoding="utf-8") as f:
+                self.role_skill_benchmarks = json.load(f)
+            with open(os.path.join(rec_dir, "skill_taxonomy_config.json"), "r", encoding="utf-8") as f:
+                self.skill_taxonomy_config = json.load(f)
 
-        # 3. Job Matching Artifacts
-        self.match_score_regressor = joblib.load(os.path.join(mat_dir, "match_score_regressor_hgb.pkl"))
-        self.match_tier_classifier = joblib.load(os.path.join(mat_dir, "match_tier_classifier_rf.pkl"))
-        with open(os.path.join(mat_dir, "hybrid_match_scoring_config.json"), "r", encoding="utf-8") as f:
-            self.hybrid_scoring_config = json.load(f)
+            self.canonical_skills = self.skill_taxonomy_config.get("skills", {})
+            self.synonyms_map = self.skill_taxonomy_config.get("synonyms_map", {})
+            self.single_word_skills = {s for s in self.canonical_skills if " " not in s}
+            self.multi_word_skills = [s for s in self.canonical_skills if " " in s]
 
-        # 4. Metadata
-        meta_path = os.path.join(self.models_root, "model_metadata.json")
-        if os.path.isfile(meta_path):
-            with open(meta_path, "r", encoding="utf-8") as f:
-                self.model_metadata = json.load(f)
+            # 3. Job Matching Artifacts
+            self.match_score_regressor = joblib.load(os.path.join(mat_dir, "match_score_regressor_hgb.pkl"))
+            self.match_tier_classifier = joblib.load(os.path.join(mat_dir, "match_tier_classifier_rf.pkl"))
+            with open(os.path.join(mat_dir, "hybrid_match_scoring_config.json"), "r", encoding="utf-8") as f:
+                self.hybrid_scoring_config = json.load(f)
 
-        self.loaded = True
+            # 4. Metadata
+            meta_path = os.path.join(self.models_root, "model_metadata.json")
+            if os.path.isfile(meta_path):
+                with open(meta_path, "r", encoding="utf-8") as f:
+                    self.model_metadata = json.load(f)
+
+            self.loaded = True
 
     def extract_skills(self, text: str) -> Dict[str, Any]:
         if not self.loaded:

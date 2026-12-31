@@ -90,9 +90,10 @@ export default function MyProfile() {
   const [errorMessage, setErrorMessage] = useState('');
   const fileInputRef = useRef(null);
 
-  const [personalInfo, setPersonalInfo] = useState(() =>
-    loadSaved('cm_profile_personal', INITIAL_PERSONAL)
-  );
+  const [personalInfo, setPersonalInfo] = useState(() => ({
+    ...INITIAL_PERSONAL,
+    ...loadSaved('cm_profile_personal', INITIAL_PERSONAL),
+  }));
   const [education, setEducation] = useState(() =>
     loadSaved('cm_profile_education', INITIAL_EDUCATION)
   );

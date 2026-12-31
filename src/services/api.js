@@ -134,6 +134,16 @@ async function apiRequest(endpoint, options = {}) {
 }
 
 /**
+ * Silently pre-warms the backend server (useful on Login/Register pages to wake Render early)
+ */
+export function warmupBackend() {
+  const target = CONFIGURED_API_BASE
+    ? CONFIGURED_API_BASE.replace(/\/api\/v1$/, '/health')
+    : '/api/v1/health';
+  fetch(target, { method: 'GET', cache: 'no-store' }).catch(() => {});
+}
+
+/**
  * Authentication APIs (Backed directly by FastAPI + Excel Workbook Database)
  */
 export async function registerUser({ full_name, email, password, target_role = 'Data Scientist' }) {
@@ -362,6 +372,7 @@ export function normalizeStoredDetailToLiveShape(detail) {
 }
 
 export default {
+  warmupBackend,
   registerUser,
   loginUser,
   getCurrentUserProfile,

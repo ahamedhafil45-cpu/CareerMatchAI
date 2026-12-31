@@ -3,6 +3,7 @@ CareerMatch AI — FastAPI Main Application Entrypoint
 """
 
 import os
+import threading
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -22,8 +23,7 @@ from backend.app.api.routes import (
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    # Preload Stage 6 ML models and NLP taxonomies at startup
-    model_registry.load_all()
+    # Initialize Excel workbook immediately so auth & data routes are ready without delay
     excel_manager.ensure_workbook_initialized()
     # Ensure default portal account exists in Users sheet
     excel_manager.register_or_get_user(
@@ -32,6 +32,8 @@ async def lifespan(app: FastAPI):
         password="CareerMatch@2026",
         target_role="Data Scientist",
     )
+    # Preload Stage 6 ML models in a background thread so cold-start auth is never blocked
+    threading.Thread(target=model_registry.load_all, daemon=True).start()
     yield
 
 

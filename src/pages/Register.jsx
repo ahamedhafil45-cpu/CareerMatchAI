@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   GraduationCap,
@@ -11,7 +11,7 @@ import {
   AlertCircle,
   CheckCircle2
 } from 'lucide-react';
-import { registerUser } from '../services/api';
+import { registerUser, warmupBackend } from '../services/api';
 
 export default function Register({ onRegisterSuccess }) {
   const navigate = useNavigate();
@@ -24,6 +24,10 @@ export default function Register({ onRegisterSuccess }) {
   const [error, setError] = useState('');
   const [successMessage, setSuccessMessage] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
+
+  useEffect(() => {
+    warmupBackend();
+  }, []);
 
   const passwordLongEnough = password.length >= 6;
   const passwordsMatch =

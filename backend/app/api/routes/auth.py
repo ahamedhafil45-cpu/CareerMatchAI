@@ -2,7 +2,7 @@
 CareerMatch AI — Authentication Routes (/api/v1/auth)
 """
 
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, status
 from backend.app.schemas.api_schemas import UserRegisterRequest, UserLoginRequest, AuthTokenResponse
 from backend.app.database.excel_manager import excel_manager
 from backend.app.utils.security import create_access_token
@@ -35,13 +35,19 @@ def register_user(payload: UserRegisterRequest):
 
 
 @router.post("/login", response_model=AuthTokenResponse)
-def login_user(payload: UserLoginRequest):
-    user = excel_manager.authenticate_user(payload.email, payload.password)
+def login_user(payload: UserLoginRequest, background_tasks: BackgroundTasks = None):
+    user = excel_manager.authenticate_user(
+        payload.email,
+        payload.password,
+        defer_last_login_write=background_tasks is not None,
+    )
     if not user:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Invalid email or password.",
         )
+    if background_tasks is not None:
+        background_tasks.add_task(excel_manager.update_user_last_login, dict(user))
     token = create_access_token(
         user_id=user["user_id"],
         email=user["email"],

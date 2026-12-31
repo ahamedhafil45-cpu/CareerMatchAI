@@ -109,11 +109,25 @@ const FAQS = [
 
 export default function HelpSupport() {
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
-  const [contactForm, setContactForm] = useState({
-    fullName: 'Ahamed Hafil',
-    email: 'ahamedhafil@email.com',
-    subject: 'General Platform Inquiry',
-    message: '',
+  const [contactForm, setContactForm] = useState(() => {
+    let initialName = '';
+    let initialEmail = sessionStorage.getItem('cm_user_email') || '';
+    try {
+      const saved = localStorage.getItem('cm_profile_personal');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        initialName = parsed?.fullName || '';
+        initialEmail = parsed?.email || initialEmail;
+      }
+    } catch {
+      // ignore storage errors
+    }
+    return {
+      fullName: initialName,
+      email: initialEmail,
+      subject: 'General Platform Inquiry',
+      message: '',
+    };
   });
   const [formError, setFormError] = useState('');
   const [toastMessage, setToastMessage] = useState(null);

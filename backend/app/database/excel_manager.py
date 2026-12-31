@@ -106,6 +106,7 @@ class ExcelWorkbookManager:
     def __init__(self, workbook_path: Optional[str] = None):
         self.workbook_path = workbook_path or settings.EXCEL_DB_PATH
         self._lock = threading.RLock()
+        self._users_cache: Optional[Dict[str, Dict[str, Any]]] = None
 
     def workbook_exists(self) -> bool:
         return os.path.isfile(self.workbook_path)
@@ -237,19 +238,31 @@ class ExcelWorkbookManager:
                 ws.append([record.get(col, "") for col in cols])
 
             self._atomic_save_workbook(wb)
+            if sheet_name == "Users":
+                self._users_cache = None
             return record
 
     # -------------------------------------------------------------------------
     # User Management Operations
     # -------------------------------------------------------------------------
+    def _load_users_cache_locked(self) -> Dict[str, Dict[str, Any]]:
+        if self._users_cache is None:
+            cache: Dict[str, Dict[str, Any]] = {}
+            for u in self.read_sheet_records("Users"):
+                em = str(u.get("email", "")).strip().lower()
+                if em:
+                    cache[em] = u
+            self._users_cache = cache
+        return self._users_cache
+
     def get_user_by_email(self, email: str) -> Optional[Dict[str, Any]]:
         norm_email = (email or "").strip().lower()
         if not norm_email:
             return None
-        for u in self.read_sheet_records("Users"):
-            if str(u.get("email", "")).strip().lower() == norm_email:
-                return u
-        return None
+        with self._lock:
+            cache = self._load_users_cache_locked()
+            user = cache.get(norm_email)
+            return dict(user) if user else None
 
     def register_or_get_user(self, full_name: str, email: str, password: str, target_role: str = "Data Scientist") -> Dict[str, Any]:
         norm_email = email.strip().lower()
@@ -295,15 +308,21 @@ class ExcelWorkbookManager:
         }
         return self.append_record("Users", user_record, primary_key="email")
 
-    def authenticate_user(self, email: str, password: str) -> Optional[Dict[str, Any]]:
+    def authenticate_user(self, email: str, password: str, defer_last_login_write: bool = False) -> Optional[Dict[str, Any]]:
         user = self.get_user_by_email(email)
         if not user:
             return None
         if not verify_password(password, str(user.get("password_hash", ""))):
             return None
         user["last_login_at"] = datetime.now(timezone.utc).isoformat()
-        self.append_record("Users", user, primary_key="user_id")
+        if not defer_last_login_write:
+            self.append_record("Users", user, primary_key="user_id")
         return user
+
+    def update_user_last_login(self, user: Dict[str, Any]) -> None:
+        if not user or not user.get("user_id"):
+            return
+        self.append_record("Users", user, primary_key="user_id")
 
     # -------------------------------------------------------------------------
     # Analysis & History Persistence Operations

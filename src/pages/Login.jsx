@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   GraduationCap,
@@ -10,7 +10,7 @@ import {
   AlertCircle,
   CheckCircle2
 } from 'lucide-react';
-import { loginUser } from '../services/api';
+import { loginUser, warmupBackend } from '../services/api';
 
 function getInitialLoginEmail() {
   try {
@@ -34,6 +34,11 @@ export default function Login({ onLoginSuccess }) {
   const [resetSent, setResetSent] = useState(false);
   const [resetMessage, setResetMessage] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [slowWakeNotice, setSlowWakeNotice] = useState(false);
+
+  useEffect(() => {
+    warmupBackend();
+  }, []);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -52,6 +57,8 @@ export default function Login({ onLoginSuccess }) {
     }
 
     setIsSubmitting(true);
+    setSlowWakeNotice(false);
+    const wakeTimer = setTimeout(() => setSlowWakeNotice(true), 4000);
     try {
       const authRes = await loginUser({ email: cleanEmail, password });
       sessionStorage.setItem('cm_auth', 'true');
@@ -86,6 +93,8 @@ export default function Login({ onLoginSuccess }) {
           'Invalid email or password. Please verify your credentials or click Create Account.'
       );
     } finally {
+      clearTimeout(wakeTimer);
+      setSlowWakeNotice(false);
       setIsSubmitting(false);
     }
   };
@@ -366,9 +375,14 @@ export default function Login({ onLoginSuccess }) {
               disabled={isSubmitting}
               className="w-full h-12 px-6 rounded-xl bg-gradient-to-r from-[#635BFF] to-[#8B5CF6] hover:opacity-95 text-white font-bold text-[15px] shadow-lg shadow-[#635BFF]/30 transition-all flex items-center justify-center gap-2 cursor-pointer"
             >
-              <span>{isSubmitting ? 'Signing In...' : 'Sign In'}</span>
+              <span>{isSubmitting ? (slowWakeNotice ? 'Waking Server & Signing In...' : 'Signing In...') : 'Sign In'}</span>
               <ArrowRight className="w-4 h-4" />
             </button>
+            {slowWakeNotice && isSubmitting && (
+              <p className="text-xs text-center text-[#64748B] font-medium">
+                Starting backend service (first request after idle may take a few seconds)...
+              </p>
+            )}
           </form>
 
           {/* Create Account Link */}
